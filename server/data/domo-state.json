@@ -1,0 +1,5181 @@
+{
+  "rooms": [
+    {
+      "id": "male-room-301",
+      "name": "기숙사 301호",
+      "roomNumber": "301호",
+      "gender": "male",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 38,
+      "reviewCount": 8,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "male-room-302",
+      "name": "기숙사 302호",
+      "roomNumber": "302호",
+      "gender": "male",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 44,
+      "reviewCount": 9,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "male-room-303",
+      "name": "기숙사 303호",
+      "roomNumber": "303호",
+      "gender": "male",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3,
+      "positiveRate": 40,
+      "reviewCount": 10,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-304",
+      "name": "기숙사 304호",
+      "roomNumber": "304호",
+      "gender": "male",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 45,
+      "reviewCount": 11,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-305",
+      "name": "기숙사 305호",
+      "roomNumber": "305호",
+      "gender": "male",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 42,
+      "reviewCount": 12,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-306",
+      "name": "기숙사 306호",
+      "roomNumber": "306호",
+      "gender": "male",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 38,
+      "reviewCount": 8,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "male-room-401",
+      "name": "기숙사 401호",
+      "roomNumber": "401호",
+      "gender": "male",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 44,
+      "reviewCount": 9,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "male-room-402",
+      "name": "기숙사 402호",
+      "roomNumber": "402호",
+      "gender": "male",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3,
+      "positiveRate": 40,
+      "reviewCount": 10,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-403",
+      "name": "기숙사 403호",
+      "roomNumber": "403호",
+      "gender": "male",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 45,
+      "reviewCount": 11,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-404",
+      "name": "기숙사 404호",
+      "roomNumber": "404호",
+      "gender": "male",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 42,
+      "reviewCount": 12,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "male-room-405",
+      "name": "기숙사 405호",
+      "roomNumber": "405호",
+      "gender": "male",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 38,
+      "reviewCount": 8,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "male-room-406",
+      "name": "기숙사 406호",
+      "roomNumber": "406호",
+      "gender": "male",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 44,
+      "reviewCount": 9,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "female-room-101",
+      "name": "기숙사 101호",
+      "roomNumber": "101호",
+      "gender": "female",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3,
+      "positiveRate": 40,
+      "reviewCount": 10,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-102",
+      "name": "기숙사 102호",
+      "roomNumber": "102호",
+      "gender": "female",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 45,
+      "reviewCount": 11,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-103",
+      "name": "기숙사 103호",
+      "roomNumber": "103호",
+      "gender": "female",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 42,
+      "reviewCount": 12,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-104",
+      "name": "기숙사 104호",
+      "roomNumber": "104호",
+      "gender": "female",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 38,
+      "reviewCount": 8,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "female-room-105",
+      "name": "기숙사 105호",
+      "roomNumber": "105호",
+      "gender": "female",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 44,
+      "reviewCount": 9,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "female-room-106",
+      "name": "기숙사 106호",
+      "roomNumber": "106호",
+      "gender": "female",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3,
+      "positiveRate": 40,
+      "reviewCount": 10,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-201",
+      "name": "기숙사 201호",
+      "roomNumber": "201호",
+      "gender": "female",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 45,
+      "reviewCount": 11,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-202",
+      "name": "기숙사 202호",
+      "roomNumber": "202호",
+      "gender": "female",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 42,
+      "reviewCount": 12,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-203",
+      "name": "기숙사 203호",
+      "roomNumber": "203호",
+      "gender": "female",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 2.9,
+      "positiveRate": 38,
+      "reviewCount": 8,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "female-room-204",
+      "name": "기숙사 204호",
+      "roomNumber": "204호",
+      "gender": "female",
+      "capacity": 2,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 44,
+      "reviewCount": 9,
+      "previewKeywords": [
+        "소음",
+        "햇빛"
+      ]
+    },
+    {
+      "id": "female-room-205",
+      "name": "기숙사 205호",
+      "roomNumber": "205호",
+      "gender": "female",
+      "capacity": 3,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        }
+      ],
+      "rating": 3,
+      "positiveRate": 40,
+      "reviewCount": 10,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    },
+    {
+      "id": "female-room-206",
+      "name": "기숙사 206호",
+      "roomNumber": "206호",
+      "gender": "female",
+      "capacity": 4,
+      "thumbnailUrl": "/images/dorm-room.jpg",
+      "imageUrl": "/images/dorm-room.jpg",
+      "imageUrls": [
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg",
+        "/images/dorm-room.jpg"
+      ],
+      "tags": [
+        {
+          "label": "시설 깔끔",
+          "tone": "filled"
+        },
+        {
+          "label": "벌레 없음",
+          "tone": "light"
+        },
+        {
+          "label": "햇빛 잘 듦",
+          "tone": "light"
+        }
+      ],
+      "rating": 3.1,
+      "positiveRate": 45,
+      "reviewCount": 11,
+      "previewKeywords": [
+        "소음",
+        "위치"
+      ]
+    }
+  ],
+  "reviewsByRoom": {
+    "male-room-301": [
+      {
+        "id": "male-room-301-r1",
+        "roomId": "male-room-301",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-301-r2",
+        "roomId": "male-room-301",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-1-0",
+          "seed-male-room-301-1-1",
+          "seed-male-room-301-1-2",
+          "seed-male-room-301-1-3",
+          "seed-male-room-301-1-4",
+          "seed-male-room-301-1-5",
+          "seed-male-room-301-1-6"
+        ]
+      },
+      {
+        "id": "male-room-301-r3",
+        "roomId": "male-room-301",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-2-0",
+          "seed-male-room-301-2-1"
+        ]
+      },
+      {
+        "id": "male-room-301-r4",
+        "roomId": "male-room-301",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-3-0",
+          "seed-male-room-301-3-1",
+          "seed-male-room-301-3-2",
+          "seed-male-room-301-3-3",
+          "seed-male-room-301-3-4",
+          "seed-male-room-301-3-5",
+          "seed-male-room-301-3-6",
+          "seed-male-room-301-3-7",
+          "seed-male-room-301-3-8"
+        ]
+      },
+      {
+        "id": "male-room-301-r5",
+        "roomId": "male-room-301",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-4-0",
+          "seed-male-room-301-4-1",
+          "seed-male-room-301-4-2",
+          "seed-male-room-301-4-3"
+        ]
+      },
+      {
+        "id": "male-room-301-r6",
+        "roomId": "male-room-301",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-5-0",
+          "seed-male-room-301-5-1",
+          "seed-male-room-301-5-2",
+          "seed-male-room-301-5-3",
+          "seed-male-room-301-5-4",
+          "seed-male-room-301-5-5",
+          "seed-male-room-301-5-6",
+          "seed-male-room-301-5-7",
+          "seed-male-room-301-5-8",
+          "seed-male-room-301-5-9",
+          "seed-male-room-301-5-10"
+        ]
+      },
+      {
+        "id": "male-room-301-r7",
+        "roomId": "male-room-301",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-6-0",
+          "seed-male-room-301-6-1",
+          "seed-male-room-301-6-2",
+          "seed-male-room-301-6-3",
+          "seed-male-room-301-6-4",
+          "seed-male-room-301-6-5"
+        ]
+      },
+      {
+        "id": "male-room-301-r8",
+        "roomId": "male-room-301",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-301-7-0"
+        ]
+      }
+    ],
+    "male-room-302": [
+      {
+        "id": "male-room-302-r1",
+        "roomId": "male-room-302",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-30T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-302-r2",
+        "roomId": "male-room-302",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-1-0",
+          "seed-male-room-302-1-1",
+          "seed-male-room-302-1-2",
+          "seed-male-room-302-1-3",
+          "seed-male-room-302-1-4",
+          "seed-male-room-302-1-5",
+          "seed-male-room-302-1-6"
+        ]
+      },
+      {
+        "id": "male-room-302-r3",
+        "roomId": "male-room-302",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-2-0",
+          "seed-male-room-302-2-1"
+        ]
+      },
+      {
+        "id": "male-room-302-r4",
+        "roomId": "male-room-302",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-3-0",
+          "seed-male-room-302-3-1",
+          "seed-male-room-302-3-2",
+          "seed-male-room-302-3-3",
+          "seed-male-room-302-3-4",
+          "seed-male-room-302-3-5",
+          "seed-male-room-302-3-6",
+          "seed-male-room-302-3-7",
+          "seed-male-room-302-3-8"
+        ]
+      },
+      {
+        "id": "male-room-302-r5",
+        "roomId": "male-room-302",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-4-0",
+          "seed-male-room-302-4-1",
+          "seed-male-room-302-4-2",
+          "seed-male-room-302-4-3"
+        ]
+      },
+      {
+        "id": "male-room-302-r6",
+        "roomId": "male-room-302",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-5-0",
+          "seed-male-room-302-5-1",
+          "seed-male-room-302-5-2",
+          "seed-male-room-302-5-3",
+          "seed-male-room-302-5-4",
+          "seed-male-room-302-5-5",
+          "seed-male-room-302-5-6",
+          "seed-male-room-302-5-7",
+          "seed-male-room-302-5-8",
+          "seed-male-room-302-5-9",
+          "seed-male-room-302-5-10"
+        ]
+      },
+      {
+        "id": "male-room-302-r7",
+        "roomId": "male-room-302",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-6-0",
+          "seed-male-room-302-6-1",
+          "seed-male-room-302-6-2",
+          "seed-male-room-302-6-3",
+          "seed-male-room-302-6-4",
+          "seed-male-room-302-6-5"
+        ]
+      },
+      {
+        "id": "male-room-302-r8",
+        "roomId": "male-room-302",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-7-0"
+        ]
+      },
+      {
+        "id": "male-room-302-r9",
+        "roomId": "male-room-302",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-302-8-0",
+          "seed-male-room-302-8-1",
+          "seed-male-room-302-8-2",
+          "seed-male-room-302-8-3",
+          "seed-male-room-302-8-4",
+          "seed-male-room-302-8-5",
+          "seed-male-room-302-8-6",
+          "seed-male-room-302-8-7"
+        ]
+      }
+    ],
+    "male-room-303": [
+      {
+        "id": "male-room-303-r1",
+        "roomId": "male-room-303",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-29T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-303-r2",
+        "roomId": "male-room-303",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-1-0",
+          "seed-male-room-303-1-1",
+          "seed-male-room-303-1-2",
+          "seed-male-room-303-1-3",
+          "seed-male-room-303-1-4",
+          "seed-male-room-303-1-5",
+          "seed-male-room-303-1-6"
+        ]
+      },
+      {
+        "id": "male-room-303-r3",
+        "roomId": "male-room-303",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-2-0",
+          "seed-male-room-303-2-1"
+        ]
+      },
+      {
+        "id": "male-room-303-r4",
+        "roomId": "male-room-303",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-3-0",
+          "seed-male-room-303-3-1",
+          "seed-male-room-303-3-2",
+          "seed-male-room-303-3-3",
+          "seed-male-room-303-3-4",
+          "seed-male-room-303-3-5",
+          "seed-male-room-303-3-6",
+          "seed-male-room-303-3-7",
+          "seed-male-room-303-3-8"
+        ]
+      },
+      {
+        "id": "male-room-303-r5",
+        "roomId": "male-room-303",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-4-0",
+          "seed-male-room-303-4-1",
+          "seed-male-room-303-4-2",
+          "seed-male-room-303-4-3"
+        ]
+      },
+      {
+        "id": "male-room-303-r6",
+        "roomId": "male-room-303",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-5-0",
+          "seed-male-room-303-5-1",
+          "seed-male-room-303-5-2",
+          "seed-male-room-303-5-3",
+          "seed-male-room-303-5-4",
+          "seed-male-room-303-5-5",
+          "seed-male-room-303-5-6",
+          "seed-male-room-303-5-7",
+          "seed-male-room-303-5-8",
+          "seed-male-room-303-5-9",
+          "seed-male-room-303-5-10"
+        ]
+      },
+      {
+        "id": "male-room-303-r7",
+        "roomId": "male-room-303",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-6-0",
+          "seed-male-room-303-6-1",
+          "seed-male-room-303-6-2",
+          "seed-male-room-303-6-3",
+          "seed-male-room-303-6-4",
+          "seed-male-room-303-6-5"
+        ]
+      },
+      {
+        "id": "male-room-303-r8",
+        "roomId": "male-room-303",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-7-0"
+        ]
+      },
+      {
+        "id": "male-room-303-r9",
+        "roomId": "male-room-303",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-8-0",
+          "seed-male-room-303-8-1",
+          "seed-male-room-303-8-2",
+          "seed-male-room-303-8-3",
+          "seed-male-room-303-8-4",
+          "seed-male-room-303-8-5",
+          "seed-male-room-303-8-6",
+          "seed-male-room-303-8-7"
+        ]
+      },
+      {
+        "id": "male-room-303-r10",
+        "roomId": "male-room-303",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-303-9-0",
+          "seed-male-room-303-9-1",
+          "seed-male-room-303-9-2"
+        ]
+      }
+    ],
+    "male-room-304": [
+      {
+        "id": "male-room-304-r1",
+        "roomId": "male-room-304",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-304-r2",
+        "roomId": "male-room-304",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-1-0",
+          "seed-male-room-304-1-1",
+          "seed-male-room-304-1-2",
+          "seed-male-room-304-1-3",
+          "seed-male-room-304-1-4",
+          "seed-male-room-304-1-5",
+          "seed-male-room-304-1-6"
+        ]
+      },
+      {
+        "id": "male-room-304-r3",
+        "roomId": "male-room-304",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-2-0",
+          "seed-male-room-304-2-1"
+        ]
+      },
+      {
+        "id": "male-room-304-r4",
+        "roomId": "male-room-304",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-3-0",
+          "seed-male-room-304-3-1",
+          "seed-male-room-304-3-2",
+          "seed-male-room-304-3-3",
+          "seed-male-room-304-3-4",
+          "seed-male-room-304-3-5",
+          "seed-male-room-304-3-6",
+          "seed-male-room-304-3-7",
+          "seed-male-room-304-3-8"
+        ]
+      },
+      {
+        "id": "male-room-304-r5",
+        "roomId": "male-room-304",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-4-0",
+          "seed-male-room-304-4-1",
+          "seed-male-room-304-4-2",
+          "seed-male-room-304-4-3"
+        ]
+      },
+      {
+        "id": "male-room-304-r6",
+        "roomId": "male-room-304",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-5-0",
+          "seed-male-room-304-5-1",
+          "seed-male-room-304-5-2",
+          "seed-male-room-304-5-3",
+          "seed-male-room-304-5-4",
+          "seed-male-room-304-5-5",
+          "seed-male-room-304-5-6",
+          "seed-male-room-304-5-7",
+          "seed-male-room-304-5-8",
+          "seed-male-room-304-5-9",
+          "seed-male-room-304-5-10"
+        ]
+      },
+      {
+        "id": "male-room-304-r7",
+        "roomId": "male-room-304",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-6-0",
+          "seed-male-room-304-6-1",
+          "seed-male-room-304-6-2",
+          "seed-male-room-304-6-3",
+          "seed-male-room-304-6-4",
+          "seed-male-room-304-6-5"
+        ]
+      },
+      {
+        "id": "male-room-304-r8",
+        "roomId": "male-room-304",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-7-0"
+        ]
+      },
+      {
+        "id": "male-room-304-r9",
+        "roomId": "male-room-304",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-8-0",
+          "seed-male-room-304-8-1",
+          "seed-male-room-304-8-2",
+          "seed-male-room-304-8-3",
+          "seed-male-room-304-8-4",
+          "seed-male-room-304-8-5",
+          "seed-male-room-304-8-6",
+          "seed-male-room-304-8-7"
+        ]
+      },
+      {
+        "id": "male-room-304-r10",
+        "roomId": "male-room-304",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-9-0",
+          "seed-male-room-304-9-1",
+          "seed-male-room-304-9-2"
+        ]
+      },
+      {
+        "id": "male-room-304-r11",
+        "roomId": "male-room-304",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-304-10-0",
+          "seed-male-room-304-10-1",
+          "seed-male-room-304-10-2",
+          "seed-male-room-304-10-3",
+          "seed-male-room-304-10-4",
+          "seed-male-room-304-10-5",
+          "seed-male-room-304-10-6",
+          "seed-male-room-304-10-7",
+          "seed-male-room-304-10-8",
+          "seed-male-room-304-10-9"
+        ]
+      }
+    ],
+    "male-room-305": [
+      {
+        "id": "male-room-305-r1",
+        "roomId": "male-room-305",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-305-r2",
+        "roomId": "male-room-305",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-1-0",
+          "seed-male-room-305-1-1",
+          "seed-male-room-305-1-2",
+          "seed-male-room-305-1-3",
+          "seed-male-room-305-1-4",
+          "seed-male-room-305-1-5",
+          "seed-male-room-305-1-6"
+        ]
+      },
+      {
+        "id": "male-room-305-r3",
+        "roomId": "male-room-305",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-2-0",
+          "seed-male-room-305-2-1"
+        ]
+      },
+      {
+        "id": "male-room-305-r4",
+        "roomId": "male-room-305",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-3-0",
+          "seed-male-room-305-3-1",
+          "seed-male-room-305-3-2",
+          "seed-male-room-305-3-3",
+          "seed-male-room-305-3-4",
+          "seed-male-room-305-3-5",
+          "seed-male-room-305-3-6",
+          "seed-male-room-305-3-7",
+          "seed-male-room-305-3-8"
+        ]
+      },
+      {
+        "id": "male-room-305-r5",
+        "roomId": "male-room-305",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-4-0",
+          "seed-male-room-305-4-1",
+          "seed-male-room-305-4-2",
+          "seed-male-room-305-4-3"
+        ]
+      },
+      {
+        "id": "male-room-305-r6",
+        "roomId": "male-room-305",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-5-0",
+          "seed-male-room-305-5-1",
+          "seed-male-room-305-5-2",
+          "seed-male-room-305-5-3",
+          "seed-male-room-305-5-4",
+          "seed-male-room-305-5-5",
+          "seed-male-room-305-5-6",
+          "seed-male-room-305-5-7",
+          "seed-male-room-305-5-8",
+          "seed-male-room-305-5-9",
+          "seed-male-room-305-5-10"
+        ]
+      },
+      {
+        "id": "male-room-305-r7",
+        "roomId": "male-room-305",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-6-0",
+          "seed-male-room-305-6-1",
+          "seed-male-room-305-6-2",
+          "seed-male-room-305-6-3",
+          "seed-male-room-305-6-4",
+          "seed-male-room-305-6-5"
+        ]
+      },
+      {
+        "id": "male-room-305-r8",
+        "roomId": "male-room-305",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-7-0"
+        ]
+      },
+      {
+        "id": "male-room-305-r9",
+        "roomId": "male-room-305",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-8-0",
+          "seed-male-room-305-8-1",
+          "seed-male-room-305-8-2",
+          "seed-male-room-305-8-3",
+          "seed-male-room-305-8-4",
+          "seed-male-room-305-8-5",
+          "seed-male-room-305-8-6",
+          "seed-male-room-305-8-7"
+        ]
+      },
+      {
+        "id": "male-room-305-r10",
+        "roomId": "male-room-305",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-09T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-9-0",
+          "seed-male-room-305-9-1",
+          "seed-male-room-305-9-2"
+        ]
+      },
+      {
+        "id": "male-room-305-r11",
+        "roomId": "male-room-305",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-07T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-10-0",
+          "seed-male-room-305-10-1",
+          "seed-male-room-305-10-2",
+          "seed-male-room-305-10-3",
+          "seed-male-room-305-10-4",
+          "seed-male-room-305-10-5",
+          "seed-male-room-305-10-6",
+          "seed-male-room-305-10-7",
+          "seed-male-room-305-10-8",
+          "seed-male-room-305-10-9"
+        ]
+      },
+      {
+        "id": "male-room-305-r12",
+        "roomId": "male-room-305",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 5,
+        "helpedByMe": false,
+        "createdAt": "2026-05-05T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-305-11-0",
+          "seed-male-room-305-11-1",
+          "seed-male-room-305-11-2",
+          "seed-male-room-305-11-3",
+          "seed-male-room-305-11-4"
+        ]
+      }
+    ],
+    "male-room-306": [
+      {
+        "id": "male-room-306-r1",
+        "roomId": "male-room-306",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-306-r2",
+        "roomId": "male-room-306",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-1-0",
+          "seed-male-room-306-1-1",
+          "seed-male-room-306-1-2",
+          "seed-male-room-306-1-3",
+          "seed-male-room-306-1-4",
+          "seed-male-room-306-1-5",
+          "seed-male-room-306-1-6"
+        ]
+      },
+      {
+        "id": "male-room-306-r3",
+        "roomId": "male-room-306",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-2-0",
+          "seed-male-room-306-2-1"
+        ]
+      },
+      {
+        "id": "male-room-306-r4",
+        "roomId": "male-room-306",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-3-0",
+          "seed-male-room-306-3-1",
+          "seed-male-room-306-3-2",
+          "seed-male-room-306-3-3",
+          "seed-male-room-306-3-4",
+          "seed-male-room-306-3-5",
+          "seed-male-room-306-3-6",
+          "seed-male-room-306-3-7",
+          "seed-male-room-306-3-8"
+        ]
+      },
+      {
+        "id": "male-room-306-r5",
+        "roomId": "male-room-306",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-4-0",
+          "seed-male-room-306-4-1",
+          "seed-male-room-306-4-2",
+          "seed-male-room-306-4-3"
+        ]
+      },
+      {
+        "id": "male-room-306-r6",
+        "roomId": "male-room-306",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-5-0",
+          "seed-male-room-306-5-1",
+          "seed-male-room-306-5-2",
+          "seed-male-room-306-5-3",
+          "seed-male-room-306-5-4",
+          "seed-male-room-306-5-5",
+          "seed-male-room-306-5-6",
+          "seed-male-room-306-5-7",
+          "seed-male-room-306-5-8",
+          "seed-male-room-306-5-9",
+          "seed-male-room-306-5-10"
+        ]
+      },
+      {
+        "id": "male-room-306-r7",
+        "roomId": "male-room-306",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-6-0",
+          "seed-male-room-306-6-1",
+          "seed-male-room-306-6-2",
+          "seed-male-room-306-6-3",
+          "seed-male-room-306-6-4",
+          "seed-male-room-306-6-5"
+        ]
+      },
+      {
+        "id": "male-room-306-r8",
+        "roomId": "male-room-306",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-306-7-0"
+        ]
+      }
+    ],
+    "male-room-401": [
+      {
+        "id": "male-room-401-r1",
+        "roomId": "male-room-401",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-401-r2",
+        "roomId": "male-room-401",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-1-0",
+          "seed-male-room-401-1-1",
+          "seed-male-room-401-1-2",
+          "seed-male-room-401-1-3",
+          "seed-male-room-401-1-4",
+          "seed-male-room-401-1-5",
+          "seed-male-room-401-1-6"
+        ]
+      },
+      {
+        "id": "male-room-401-r3",
+        "roomId": "male-room-401",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-2-0",
+          "seed-male-room-401-2-1"
+        ]
+      },
+      {
+        "id": "male-room-401-r4",
+        "roomId": "male-room-401",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-3-0",
+          "seed-male-room-401-3-1",
+          "seed-male-room-401-3-2",
+          "seed-male-room-401-3-3",
+          "seed-male-room-401-3-4",
+          "seed-male-room-401-3-5",
+          "seed-male-room-401-3-6",
+          "seed-male-room-401-3-7",
+          "seed-male-room-401-3-8"
+        ]
+      },
+      {
+        "id": "male-room-401-r5",
+        "roomId": "male-room-401",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-4-0",
+          "seed-male-room-401-4-1",
+          "seed-male-room-401-4-2",
+          "seed-male-room-401-4-3"
+        ]
+      },
+      {
+        "id": "male-room-401-r6",
+        "roomId": "male-room-401",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-5-0",
+          "seed-male-room-401-5-1",
+          "seed-male-room-401-5-2",
+          "seed-male-room-401-5-3",
+          "seed-male-room-401-5-4",
+          "seed-male-room-401-5-5",
+          "seed-male-room-401-5-6",
+          "seed-male-room-401-5-7",
+          "seed-male-room-401-5-8",
+          "seed-male-room-401-5-9",
+          "seed-male-room-401-5-10"
+        ]
+      },
+      {
+        "id": "male-room-401-r7",
+        "roomId": "male-room-401",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-6-0",
+          "seed-male-room-401-6-1",
+          "seed-male-room-401-6-2",
+          "seed-male-room-401-6-3",
+          "seed-male-room-401-6-4",
+          "seed-male-room-401-6-5"
+        ]
+      },
+      {
+        "id": "male-room-401-r8",
+        "roomId": "male-room-401",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-7-0"
+        ]
+      },
+      {
+        "id": "male-room-401-r9",
+        "roomId": "male-room-401",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-401-8-0",
+          "seed-male-room-401-8-1",
+          "seed-male-room-401-8-2",
+          "seed-male-room-401-8-3",
+          "seed-male-room-401-8-4",
+          "seed-male-room-401-8-5",
+          "seed-male-room-401-8-6",
+          "seed-male-room-401-8-7"
+        ]
+      }
+    ],
+    "male-room-402": [
+      {
+        "id": "male-room-402-r1",
+        "roomId": "male-room-402",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-30T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-402-r2",
+        "roomId": "male-room-402",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-1-0",
+          "seed-male-room-402-1-1",
+          "seed-male-room-402-1-2",
+          "seed-male-room-402-1-3",
+          "seed-male-room-402-1-4",
+          "seed-male-room-402-1-5",
+          "seed-male-room-402-1-6"
+        ]
+      },
+      {
+        "id": "male-room-402-r3",
+        "roomId": "male-room-402",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-2-0",
+          "seed-male-room-402-2-1"
+        ]
+      },
+      {
+        "id": "male-room-402-r4",
+        "roomId": "male-room-402",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-3-0",
+          "seed-male-room-402-3-1",
+          "seed-male-room-402-3-2",
+          "seed-male-room-402-3-3",
+          "seed-male-room-402-3-4",
+          "seed-male-room-402-3-5",
+          "seed-male-room-402-3-6",
+          "seed-male-room-402-3-7",
+          "seed-male-room-402-3-8"
+        ]
+      },
+      {
+        "id": "male-room-402-r5",
+        "roomId": "male-room-402",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-4-0",
+          "seed-male-room-402-4-1",
+          "seed-male-room-402-4-2",
+          "seed-male-room-402-4-3"
+        ]
+      },
+      {
+        "id": "male-room-402-r6",
+        "roomId": "male-room-402",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-5-0",
+          "seed-male-room-402-5-1",
+          "seed-male-room-402-5-2",
+          "seed-male-room-402-5-3",
+          "seed-male-room-402-5-4",
+          "seed-male-room-402-5-5",
+          "seed-male-room-402-5-6",
+          "seed-male-room-402-5-7",
+          "seed-male-room-402-5-8",
+          "seed-male-room-402-5-9",
+          "seed-male-room-402-5-10"
+        ]
+      },
+      {
+        "id": "male-room-402-r7",
+        "roomId": "male-room-402",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-6-0",
+          "seed-male-room-402-6-1",
+          "seed-male-room-402-6-2",
+          "seed-male-room-402-6-3",
+          "seed-male-room-402-6-4",
+          "seed-male-room-402-6-5"
+        ]
+      },
+      {
+        "id": "male-room-402-r8",
+        "roomId": "male-room-402",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-7-0"
+        ]
+      },
+      {
+        "id": "male-room-402-r9",
+        "roomId": "male-room-402",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-8-0",
+          "seed-male-room-402-8-1",
+          "seed-male-room-402-8-2",
+          "seed-male-room-402-8-3",
+          "seed-male-room-402-8-4",
+          "seed-male-room-402-8-5",
+          "seed-male-room-402-8-6",
+          "seed-male-room-402-8-7"
+        ]
+      },
+      {
+        "id": "male-room-402-r10",
+        "roomId": "male-room-402",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-402-9-0",
+          "seed-male-room-402-9-1",
+          "seed-male-room-402-9-2"
+        ]
+      }
+    ],
+    "male-room-403": [
+      {
+        "id": "male-room-403-r1",
+        "roomId": "male-room-403",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-29T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-403-r2",
+        "roomId": "male-room-403",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-1-0",
+          "seed-male-room-403-1-1",
+          "seed-male-room-403-1-2",
+          "seed-male-room-403-1-3",
+          "seed-male-room-403-1-4",
+          "seed-male-room-403-1-5",
+          "seed-male-room-403-1-6"
+        ]
+      },
+      {
+        "id": "male-room-403-r3",
+        "roomId": "male-room-403",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-2-0",
+          "seed-male-room-403-2-1"
+        ]
+      },
+      {
+        "id": "male-room-403-r4",
+        "roomId": "male-room-403",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-3-0",
+          "seed-male-room-403-3-1",
+          "seed-male-room-403-3-2",
+          "seed-male-room-403-3-3",
+          "seed-male-room-403-3-4",
+          "seed-male-room-403-3-5",
+          "seed-male-room-403-3-6",
+          "seed-male-room-403-3-7",
+          "seed-male-room-403-3-8"
+        ]
+      },
+      {
+        "id": "male-room-403-r5",
+        "roomId": "male-room-403",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-4-0",
+          "seed-male-room-403-4-1",
+          "seed-male-room-403-4-2",
+          "seed-male-room-403-4-3"
+        ]
+      },
+      {
+        "id": "male-room-403-r6",
+        "roomId": "male-room-403",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-5-0",
+          "seed-male-room-403-5-1",
+          "seed-male-room-403-5-2",
+          "seed-male-room-403-5-3",
+          "seed-male-room-403-5-4",
+          "seed-male-room-403-5-5",
+          "seed-male-room-403-5-6",
+          "seed-male-room-403-5-7",
+          "seed-male-room-403-5-8",
+          "seed-male-room-403-5-9",
+          "seed-male-room-403-5-10"
+        ]
+      },
+      {
+        "id": "male-room-403-r7",
+        "roomId": "male-room-403",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-6-0",
+          "seed-male-room-403-6-1",
+          "seed-male-room-403-6-2",
+          "seed-male-room-403-6-3",
+          "seed-male-room-403-6-4",
+          "seed-male-room-403-6-5"
+        ]
+      },
+      {
+        "id": "male-room-403-r8",
+        "roomId": "male-room-403",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-7-0"
+        ]
+      },
+      {
+        "id": "male-room-403-r9",
+        "roomId": "male-room-403",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-8-0",
+          "seed-male-room-403-8-1",
+          "seed-male-room-403-8-2",
+          "seed-male-room-403-8-3",
+          "seed-male-room-403-8-4",
+          "seed-male-room-403-8-5",
+          "seed-male-room-403-8-6",
+          "seed-male-room-403-8-7"
+        ]
+      },
+      {
+        "id": "male-room-403-r10",
+        "roomId": "male-room-403",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-9-0",
+          "seed-male-room-403-9-1",
+          "seed-male-room-403-9-2"
+        ]
+      },
+      {
+        "id": "male-room-403-r11",
+        "roomId": "male-room-403",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-09T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-403-10-0",
+          "seed-male-room-403-10-1",
+          "seed-male-room-403-10-2",
+          "seed-male-room-403-10-3",
+          "seed-male-room-403-10-4",
+          "seed-male-room-403-10-5",
+          "seed-male-room-403-10-6",
+          "seed-male-room-403-10-7",
+          "seed-male-room-403-10-8",
+          "seed-male-room-403-10-9"
+        ]
+      }
+    ],
+    "male-room-404": [
+      {
+        "id": "male-room-404-r1",
+        "roomId": "male-room-404",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-404-r2",
+        "roomId": "male-room-404",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-1-0",
+          "seed-male-room-404-1-1",
+          "seed-male-room-404-1-2",
+          "seed-male-room-404-1-3",
+          "seed-male-room-404-1-4",
+          "seed-male-room-404-1-5",
+          "seed-male-room-404-1-6"
+        ]
+      },
+      {
+        "id": "male-room-404-r3",
+        "roomId": "male-room-404",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-2-0",
+          "seed-male-room-404-2-1"
+        ]
+      },
+      {
+        "id": "male-room-404-r4",
+        "roomId": "male-room-404",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-3-0",
+          "seed-male-room-404-3-1",
+          "seed-male-room-404-3-2",
+          "seed-male-room-404-3-3",
+          "seed-male-room-404-3-4",
+          "seed-male-room-404-3-5",
+          "seed-male-room-404-3-6",
+          "seed-male-room-404-3-7",
+          "seed-male-room-404-3-8"
+        ]
+      },
+      {
+        "id": "male-room-404-r5",
+        "roomId": "male-room-404",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-4-0",
+          "seed-male-room-404-4-1",
+          "seed-male-room-404-4-2",
+          "seed-male-room-404-4-3"
+        ]
+      },
+      {
+        "id": "male-room-404-r6",
+        "roomId": "male-room-404",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-5-0",
+          "seed-male-room-404-5-1",
+          "seed-male-room-404-5-2",
+          "seed-male-room-404-5-3",
+          "seed-male-room-404-5-4",
+          "seed-male-room-404-5-5",
+          "seed-male-room-404-5-6",
+          "seed-male-room-404-5-7",
+          "seed-male-room-404-5-8",
+          "seed-male-room-404-5-9",
+          "seed-male-room-404-5-10"
+        ]
+      },
+      {
+        "id": "male-room-404-r7",
+        "roomId": "male-room-404",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-6-0",
+          "seed-male-room-404-6-1",
+          "seed-male-room-404-6-2",
+          "seed-male-room-404-6-3",
+          "seed-male-room-404-6-4",
+          "seed-male-room-404-6-5"
+        ]
+      },
+      {
+        "id": "male-room-404-r8",
+        "roomId": "male-room-404",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-7-0"
+        ]
+      },
+      {
+        "id": "male-room-404-r9",
+        "roomId": "male-room-404",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-8-0",
+          "seed-male-room-404-8-1",
+          "seed-male-room-404-8-2",
+          "seed-male-room-404-8-3",
+          "seed-male-room-404-8-4",
+          "seed-male-room-404-8-5",
+          "seed-male-room-404-8-6",
+          "seed-male-room-404-8-7"
+        ]
+      },
+      {
+        "id": "male-room-404-r10",
+        "roomId": "male-room-404",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-9-0",
+          "seed-male-room-404-9-1",
+          "seed-male-room-404-9-2"
+        ]
+      },
+      {
+        "id": "male-room-404-r11",
+        "roomId": "male-room-404",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-10-0",
+          "seed-male-room-404-10-1",
+          "seed-male-room-404-10-2",
+          "seed-male-room-404-10-3",
+          "seed-male-room-404-10-4",
+          "seed-male-room-404-10-5",
+          "seed-male-room-404-10-6",
+          "seed-male-room-404-10-7",
+          "seed-male-room-404-10-8",
+          "seed-male-room-404-10-9"
+        ]
+      },
+      {
+        "id": "male-room-404-r12",
+        "roomId": "male-room-404",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 5,
+        "helpedByMe": false,
+        "createdAt": "2026-05-06T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-404-11-0",
+          "seed-male-room-404-11-1",
+          "seed-male-room-404-11-2",
+          "seed-male-room-404-11-3",
+          "seed-male-room-404-11-4"
+        ]
+      }
+    ],
+    "male-room-405": [
+      {
+        "id": "male-room-405-r1",
+        "roomId": "male-room-405",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-405-r2",
+        "roomId": "male-room-405",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-1-0",
+          "seed-male-room-405-1-1",
+          "seed-male-room-405-1-2",
+          "seed-male-room-405-1-3",
+          "seed-male-room-405-1-4",
+          "seed-male-room-405-1-5",
+          "seed-male-room-405-1-6"
+        ]
+      },
+      {
+        "id": "male-room-405-r3",
+        "roomId": "male-room-405",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-2-0",
+          "seed-male-room-405-2-1"
+        ]
+      },
+      {
+        "id": "male-room-405-r4",
+        "roomId": "male-room-405",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-3-0",
+          "seed-male-room-405-3-1",
+          "seed-male-room-405-3-2",
+          "seed-male-room-405-3-3",
+          "seed-male-room-405-3-4",
+          "seed-male-room-405-3-5",
+          "seed-male-room-405-3-6",
+          "seed-male-room-405-3-7",
+          "seed-male-room-405-3-8"
+        ]
+      },
+      {
+        "id": "male-room-405-r5",
+        "roomId": "male-room-405",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-4-0",
+          "seed-male-room-405-4-1",
+          "seed-male-room-405-4-2",
+          "seed-male-room-405-4-3"
+        ]
+      },
+      {
+        "id": "male-room-405-r6",
+        "roomId": "male-room-405",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-5-0",
+          "seed-male-room-405-5-1",
+          "seed-male-room-405-5-2",
+          "seed-male-room-405-5-3",
+          "seed-male-room-405-5-4",
+          "seed-male-room-405-5-5",
+          "seed-male-room-405-5-6",
+          "seed-male-room-405-5-7",
+          "seed-male-room-405-5-8",
+          "seed-male-room-405-5-9",
+          "seed-male-room-405-5-10"
+        ]
+      },
+      {
+        "id": "male-room-405-r7",
+        "roomId": "male-room-405",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-6-0",
+          "seed-male-room-405-6-1",
+          "seed-male-room-405-6-2",
+          "seed-male-room-405-6-3",
+          "seed-male-room-405-6-4",
+          "seed-male-room-405-6-5"
+        ]
+      },
+      {
+        "id": "male-room-405-r8",
+        "roomId": "male-room-405",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-405-7-0"
+        ]
+      }
+    ],
+    "male-room-406": [
+      {
+        "id": "male-room-406-r1",
+        "roomId": "male-room-406",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "male-room-406-r2",
+        "roomId": "male-room-406",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-1-0",
+          "seed-male-room-406-1-1",
+          "seed-male-room-406-1-2",
+          "seed-male-room-406-1-3",
+          "seed-male-room-406-1-4",
+          "seed-male-room-406-1-5",
+          "seed-male-room-406-1-6"
+        ]
+      },
+      {
+        "id": "male-room-406-r3",
+        "roomId": "male-room-406",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-2-0",
+          "seed-male-room-406-2-1"
+        ]
+      },
+      {
+        "id": "male-room-406-r4",
+        "roomId": "male-room-406",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-3-0",
+          "seed-male-room-406-3-1",
+          "seed-male-room-406-3-2",
+          "seed-male-room-406-3-3",
+          "seed-male-room-406-3-4",
+          "seed-male-room-406-3-5",
+          "seed-male-room-406-3-6",
+          "seed-male-room-406-3-7",
+          "seed-male-room-406-3-8"
+        ]
+      },
+      {
+        "id": "male-room-406-r5",
+        "roomId": "male-room-406",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-4-0",
+          "seed-male-room-406-4-1",
+          "seed-male-room-406-4-2",
+          "seed-male-room-406-4-3"
+        ]
+      },
+      {
+        "id": "male-room-406-r6",
+        "roomId": "male-room-406",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-5-0",
+          "seed-male-room-406-5-1",
+          "seed-male-room-406-5-2",
+          "seed-male-room-406-5-3",
+          "seed-male-room-406-5-4",
+          "seed-male-room-406-5-5",
+          "seed-male-room-406-5-6",
+          "seed-male-room-406-5-7",
+          "seed-male-room-406-5-8",
+          "seed-male-room-406-5-9",
+          "seed-male-room-406-5-10"
+        ]
+      },
+      {
+        "id": "male-room-406-r7",
+        "roomId": "male-room-406",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-6-0",
+          "seed-male-room-406-6-1",
+          "seed-male-room-406-6-2",
+          "seed-male-room-406-6-3",
+          "seed-male-room-406-6-4",
+          "seed-male-room-406-6-5"
+        ]
+      },
+      {
+        "id": "male-room-406-r8",
+        "roomId": "male-room-406",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-7-0"
+        ]
+      },
+      {
+        "id": "male-room-406-r9",
+        "roomId": "male-room-406",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-male-room-406-8-0",
+          "seed-male-room-406-8-1",
+          "seed-male-room-406-8-2",
+          "seed-male-room-406-8-3",
+          "seed-male-room-406-8-4",
+          "seed-male-room-406-8-5",
+          "seed-male-room-406-8-6",
+          "seed-male-room-406-8-7"
+        ]
+      }
+    ],
+    "female-room-101": [
+      {
+        "id": "female-room-101-r1",
+        "roomId": "female-room-101",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-101-r2",
+        "roomId": "female-room-101",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-1-0",
+          "seed-female-room-101-1-1",
+          "seed-female-room-101-1-2",
+          "seed-female-room-101-1-3",
+          "seed-female-room-101-1-4",
+          "seed-female-room-101-1-5",
+          "seed-female-room-101-1-6"
+        ]
+      },
+      {
+        "id": "female-room-101-r3",
+        "roomId": "female-room-101",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-2-0",
+          "seed-female-room-101-2-1"
+        ]
+      },
+      {
+        "id": "female-room-101-r4",
+        "roomId": "female-room-101",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-3-0",
+          "seed-female-room-101-3-1",
+          "seed-female-room-101-3-2",
+          "seed-female-room-101-3-3",
+          "seed-female-room-101-3-4",
+          "seed-female-room-101-3-5",
+          "seed-female-room-101-3-6",
+          "seed-female-room-101-3-7",
+          "seed-female-room-101-3-8"
+        ]
+      },
+      {
+        "id": "female-room-101-r5",
+        "roomId": "female-room-101",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-4-0",
+          "seed-female-room-101-4-1",
+          "seed-female-room-101-4-2",
+          "seed-female-room-101-4-3"
+        ]
+      },
+      {
+        "id": "female-room-101-r6",
+        "roomId": "female-room-101",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-5-0",
+          "seed-female-room-101-5-1",
+          "seed-female-room-101-5-2",
+          "seed-female-room-101-5-3",
+          "seed-female-room-101-5-4",
+          "seed-female-room-101-5-5",
+          "seed-female-room-101-5-6",
+          "seed-female-room-101-5-7",
+          "seed-female-room-101-5-8",
+          "seed-female-room-101-5-9",
+          "seed-female-room-101-5-10"
+        ]
+      },
+      {
+        "id": "female-room-101-r7",
+        "roomId": "female-room-101",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-6-0",
+          "seed-female-room-101-6-1",
+          "seed-female-room-101-6-2",
+          "seed-female-room-101-6-3",
+          "seed-female-room-101-6-4",
+          "seed-female-room-101-6-5"
+        ]
+      },
+      {
+        "id": "female-room-101-r8",
+        "roomId": "female-room-101",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-7-0"
+        ]
+      },
+      {
+        "id": "female-room-101-r9",
+        "roomId": "female-room-101",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-8-0",
+          "seed-female-room-101-8-1",
+          "seed-female-room-101-8-2",
+          "seed-female-room-101-8-3",
+          "seed-female-room-101-8-4",
+          "seed-female-room-101-8-5",
+          "seed-female-room-101-8-6",
+          "seed-female-room-101-8-7"
+        ]
+      },
+      {
+        "id": "female-room-101-r10",
+        "roomId": "female-room-101",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-101-9-0",
+          "seed-female-room-101-9-1",
+          "seed-female-room-101-9-2"
+        ]
+      }
+    ],
+    "female-room-102": [
+      {
+        "id": "female-room-102-r1",
+        "roomId": "female-room-102",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-30T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-102-r2",
+        "roomId": "female-room-102",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-1-0",
+          "seed-female-room-102-1-1",
+          "seed-female-room-102-1-2",
+          "seed-female-room-102-1-3",
+          "seed-female-room-102-1-4",
+          "seed-female-room-102-1-5",
+          "seed-female-room-102-1-6"
+        ]
+      },
+      {
+        "id": "female-room-102-r3",
+        "roomId": "female-room-102",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-2-0",
+          "seed-female-room-102-2-1"
+        ]
+      },
+      {
+        "id": "female-room-102-r4",
+        "roomId": "female-room-102",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-3-0",
+          "seed-female-room-102-3-1",
+          "seed-female-room-102-3-2",
+          "seed-female-room-102-3-3",
+          "seed-female-room-102-3-4",
+          "seed-female-room-102-3-5",
+          "seed-female-room-102-3-6",
+          "seed-female-room-102-3-7",
+          "seed-female-room-102-3-8"
+        ]
+      },
+      {
+        "id": "female-room-102-r5",
+        "roomId": "female-room-102",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-4-0",
+          "seed-female-room-102-4-1",
+          "seed-female-room-102-4-2",
+          "seed-female-room-102-4-3"
+        ]
+      },
+      {
+        "id": "female-room-102-r6",
+        "roomId": "female-room-102",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-5-0",
+          "seed-female-room-102-5-1",
+          "seed-female-room-102-5-2",
+          "seed-female-room-102-5-3",
+          "seed-female-room-102-5-4",
+          "seed-female-room-102-5-5",
+          "seed-female-room-102-5-6",
+          "seed-female-room-102-5-7",
+          "seed-female-room-102-5-8",
+          "seed-female-room-102-5-9",
+          "seed-female-room-102-5-10"
+        ]
+      },
+      {
+        "id": "female-room-102-r7",
+        "roomId": "female-room-102",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-6-0",
+          "seed-female-room-102-6-1",
+          "seed-female-room-102-6-2",
+          "seed-female-room-102-6-3",
+          "seed-female-room-102-6-4",
+          "seed-female-room-102-6-5"
+        ]
+      },
+      {
+        "id": "female-room-102-r8",
+        "roomId": "female-room-102",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-7-0"
+        ]
+      },
+      {
+        "id": "female-room-102-r9",
+        "roomId": "female-room-102",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-8-0",
+          "seed-female-room-102-8-1",
+          "seed-female-room-102-8-2",
+          "seed-female-room-102-8-3",
+          "seed-female-room-102-8-4",
+          "seed-female-room-102-8-5",
+          "seed-female-room-102-8-6",
+          "seed-female-room-102-8-7"
+        ]
+      },
+      {
+        "id": "female-room-102-r10",
+        "roomId": "female-room-102",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-9-0",
+          "seed-female-room-102-9-1",
+          "seed-female-room-102-9-2"
+        ]
+      },
+      {
+        "id": "female-room-102-r11",
+        "roomId": "female-room-102",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-102-10-0",
+          "seed-female-room-102-10-1",
+          "seed-female-room-102-10-2",
+          "seed-female-room-102-10-3",
+          "seed-female-room-102-10-4",
+          "seed-female-room-102-10-5",
+          "seed-female-room-102-10-6",
+          "seed-female-room-102-10-7",
+          "seed-female-room-102-10-8",
+          "seed-female-room-102-10-9"
+        ]
+      }
+    ],
+    "female-room-103": [
+      {
+        "id": "female-room-103-r1",
+        "roomId": "female-room-103",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-29T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-103-r2",
+        "roomId": "female-room-103",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-1-0",
+          "seed-female-room-103-1-1",
+          "seed-female-room-103-1-2",
+          "seed-female-room-103-1-3",
+          "seed-female-room-103-1-4",
+          "seed-female-room-103-1-5",
+          "seed-female-room-103-1-6"
+        ]
+      },
+      {
+        "id": "female-room-103-r3",
+        "roomId": "female-room-103",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-2-0",
+          "seed-female-room-103-2-1"
+        ]
+      },
+      {
+        "id": "female-room-103-r4",
+        "roomId": "female-room-103",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-3-0",
+          "seed-female-room-103-3-1",
+          "seed-female-room-103-3-2",
+          "seed-female-room-103-3-3",
+          "seed-female-room-103-3-4",
+          "seed-female-room-103-3-5",
+          "seed-female-room-103-3-6",
+          "seed-female-room-103-3-7",
+          "seed-female-room-103-3-8"
+        ]
+      },
+      {
+        "id": "female-room-103-r5",
+        "roomId": "female-room-103",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-4-0",
+          "seed-female-room-103-4-1",
+          "seed-female-room-103-4-2",
+          "seed-female-room-103-4-3"
+        ]
+      },
+      {
+        "id": "female-room-103-r6",
+        "roomId": "female-room-103",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-5-0",
+          "seed-female-room-103-5-1",
+          "seed-female-room-103-5-2",
+          "seed-female-room-103-5-3",
+          "seed-female-room-103-5-4",
+          "seed-female-room-103-5-5",
+          "seed-female-room-103-5-6",
+          "seed-female-room-103-5-7",
+          "seed-female-room-103-5-8",
+          "seed-female-room-103-5-9",
+          "seed-female-room-103-5-10"
+        ]
+      },
+      {
+        "id": "female-room-103-r7",
+        "roomId": "female-room-103",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-6-0",
+          "seed-female-room-103-6-1",
+          "seed-female-room-103-6-2",
+          "seed-female-room-103-6-3",
+          "seed-female-room-103-6-4",
+          "seed-female-room-103-6-5"
+        ]
+      },
+      {
+        "id": "female-room-103-r8",
+        "roomId": "female-room-103",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-7-0"
+        ]
+      },
+      {
+        "id": "female-room-103-r9",
+        "roomId": "female-room-103",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-8-0",
+          "seed-female-room-103-8-1",
+          "seed-female-room-103-8-2",
+          "seed-female-room-103-8-3",
+          "seed-female-room-103-8-4",
+          "seed-female-room-103-8-5",
+          "seed-female-room-103-8-6",
+          "seed-female-room-103-8-7"
+        ]
+      },
+      {
+        "id": "female-room-103-r10",
+        "roomId": "female-room-103",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-9-0",
+          "seed-female-room-103-9-1",
+          "seed-female-room-103-9-2"
+        ]
+      },
+      {
+        "id": "female-room-103-r11",
+        "roomId": "female-room-103",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-09T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-10-0",
+          "seed-female-room-103-10-1",
+          "seed-female-room-103-10-2",
+          "seed-female-room-103-10-3",
+          "seed-female-room-103-10-4",
+          "seed-female-room-103-10-5",
+          "seed-female-room-103-10-6",
+          "seed-female-room-103-10-7",
+          "seed-female-room-103-10-8",
+          "seed-female-room-103-10-9"
+        ]
+      },
+      {
+        "id": "female-room-103-r12",
+        "roomId": "female-room-103",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 5,
+        "helpedByMe": false,
+        "createdAt": "2026-05-07T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-103-11-0",
+          "seed-female-room-103-11-1",
+          "seed-female-room-103-11-2",
+          "seed-female-room-103-11-3",
+          "seed-female-room-103-11-4"
+        ]
+      }
+    ],
+    "female-room-104": [
+      {
+        "id": "female-room-104-r1",
+        "roomId": "female-room-104",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-104-r2",
+        "roomId": "female-room-104",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-1-0",
+          "seed-female-room-104-1-1",
+          "seed-female-room-104-1-2",
+          "seed-female-room-104-1-3",
+          "seed-female-room-104-1-4",
+          "seed-female-room-104-1-5",
+          "seed-female-room-104-1-6"
+        ]
+      },
+      {
+        "id": "female-room-104-r3",
+        "roomId": "female-room-104",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-2-0",
+          "seed-female-room-104-2-1"
+        ]
+      },
+      {
+        "id": "female-room-104-r4",
+        "roomId": "female-room-104",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-3-0",
+          "seed-female-room-104-3-1",
+          "seed-female-room-104-3-2",
+          "seed-female-room-104-3-3",
+          "seed-female-room-104-3-4",
+          "seed-female-room-104-3-5",
+          "seed-female-room-104-3-6",
+          "seed-female-room-104-3-7",
+          "seed-female-room-104-3-8"
+        ]
+      },
+      {
+        "id": "female-room-104-r5",
+        "roomId": "female-room-104",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-4-0",
+          "seed-female-room-104-4-1",
+          "seed-female-room-104-4-2",
+          "seed-female-room-104-4-3"
+        ]
+      },
+      {
+        "id": "female-room-104-r6",
+        "roomId": "female-room-104",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-5-0",
+          "seed-female-room-104-5-1",
+          "seed-female-room-104-5-2",
+          "seed-female-room-104-5-3",
+          "seed-female-room-104-5-4",
+          "seed-female-room-104-5-5",
+          "seed-female-room-104-5-6",
+          "seed-female-room-104-5-7",
+          "seed-female-room-104-5-8",
+          "seed-female-room-104-5-9",
+          "seed-female-room-104-5-10"
+        ]
+      },
+      {
+        "id": "female-room-104-r7",
+        "roomId": "female-room-104",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-6-0",
+          "seed-female-room-104-6-1",
+          "seed-female-room-104-6-2",
+          "seed-female-room-104-6-3",
+          "seed-female-room-104-6-4",
+          "seed-female-room-104-6-5"
+        ]
+      },
+      {
+        "id": "female-room-104-r8",
+        "roomId": "female-room-104",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-104-7-0"
+        ]
+      }
+    ],
+    "female-room-105": [
+      {
+        "id": "female-room-105-r1",
+        "roomId": "female-room-105",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-105-r2",
+        "roomId": "female-room-105",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-1-0",
+          "seed-female-room-105-1-1",
+          "seed-female-room-105-1-2",
+          "seed-female-room-105-1-3",
+          "seed-female-room-105-1-4",
+          "seed-female-room-105-1-5",
+          "seed-female-room-105-1-6"
+        ]
+      },
+      {
+        "id": "female-room-105-r3",
+        "roomId": "female-room-105",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-2-0",
+          "seed-female-room-105-2-1"
+        ]
+      },
+      {
+        "id": "female-room-105-r4",
+        "roomId": "female-room-105",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-3-0",
+          "seed-female-room-105-3-1",
+          "seed-female-room-105-3-2",
+          "seed-female-room-105-3-3",
+          "seed-female-room-105-3-4",
+          "seed-female-room-105-3-5",
+          "seed-female-room-105-3-6",
+          "seed-female-room-105-3-7",
+          "seed-female-room-105-3-8"
+        ]
+      },
+      {
+        "id": "female-room-105-r5",
+        "roomId": "female-room-105",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-4-0",
+          "seed-female-room-105-4-1",
+          "seed-female-room-105-4-2",
+          "seed-female-room-105-4-3"
+        ]
+      },
+      {
+        "id": "female-room-105-r6",
+        "roomId": "female-room-105",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-5-0",
+          "seed-female-room-105-5-1",
+          "seed-female-room-105-5-2",
+          "seed-female-room-105-5-3",
+          "seed-female-room-105-5-4",
+          "seed-female-room-105-5-5",
+          "seed-female-room-105-5-6",
+          "seed-female-room-105-5-7",
+          "seed-female-room-105-5-8",
+          "seed-female-room-105-5-9",
+          "seed-female-room-105-5-10"
+        ]
+      },
+      {
+        "id": "female-room-105-r7",
+        "roomId": "female-room-105",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-6-0",
+          "seed-female-room-105-6-1",
+          "seed-female-room-105-6-2",
+          "seed-female-room-105-6-3",
+          "seed-female-room-105-6-4",
+          "seed-female-room-105-6-5"
+        ]
+      },
+      {
+        "id": "female-room-105-r8",
+        "roomId": "female-room-105",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-7-0"
+        ]
+      },
+      {
+        "id": "female-room-105-r9",
+        "roomId": "female-room-105",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-105-8-0",
+          "seed-female-room-105-8-1",
+          "seed-female-room-105-8-2",
+          "seed-female-room-105-8-3",
+          "seed-female-room-105-8-4",
+          "seed-female-room-105-8-5",
+          "seed-female-room-105-8-6",
+          "seed-female-room-105-8-7"
+        ]
+      }
+    ],
+    "female-room-106": [
+      {
+        "id": "female-room-106-r1",
+        "roomId": "female-room-106",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-106-r2",
+        "roomId": "female-room-106",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-1-0",
+          "seed-female-room-106-1-1",
+          "seed-female-room-106-1-2",
+          "seed-female-room-106-1-3",
+          "seed-female-room-106-1-4",
+          "seed-female-room-106-1-5",
+          "seed-female-room-106-1-6"
+        ]
+      },
+      {
+        "id": "female-room-106-r3",
+        "roomId": "female-room-106",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-2-0",
+          "seed-female-room-106-2-1"
+        ]
+      },
+      {
+        "id": "female-room-106-r4",
+        "roomId": "female-room-106",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-3-0",
+          "seed-female-room-106-3-1",
+          "seed-female-room-106-3-2",
+          "seed-female-room-106-3-3",
+          "seed-female-room-106-3-4",
+          "seed-female-room-106-3-5",
+          "seed-female-room-106-3-6",
+          "seed-female-room-106-3-7",
+          "seed-female-room-106-3-8"
+        ]
+      },
+      {
+        "id": "female-room-106-r5",
+        "roomId": "female-room-106",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-4-0",
+          "seed-female-room-106-4-1",
+          "seed-female-room-106-4-2",
+          "seed-female-room-106-4-3"
+        ]
+      },
+      {
+        "id": "female-room-106-r6",
+        "roomId": "female-room-106",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-5-0",
+          "seed-female-room-106-5-1",
+          "seed-female-room-106-5-2",
+          "seed-female-room-106-5-3",
+          "seed-female-room-106-5-4",
+          "seed-female-room-106-5-5",
+          "seed-female-room-106-5-6",
+          "seed-female-room-106-5-7",
+          "seed-female-room-106-5-8",
+          "seed-female-room-106-5-9",
+          "seed-female-room-106-5-10"
+        ]
+      },
+      {
+        "id": "female-room-106-r7",
+        "roomId": "female-room-106",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-6-0",
+          "seed-female-room-106-6-1",
+          "seed-female-room-106-6-2",
+          "seed-female-room-106-6-3",
+          "seed-female-room-106-6-4",
+          "seed-female-room-106-6-5"
+        ]
+      },
+      {
+        "id": "female-room-106-r8",
+        "roomId": "female-room-106",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-7-0"
+        ]
+      },
+      {
+        "id": "female-room-106-r9",
+        "roomId": "female-room-106",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-8-0",
+          "seed-female-room-106-8-1",
+          "seed-female-room-106-8-2",
+          "seed-female-room-106-8-3",
+          "seed-female-room-106-8-4",
+          "seed-female-room-106-8-5",
+          "seed-female-room-106-8-6",
+          "seed-female-room-106-8-7"
+        ]
+      },
+      {
+        "id": "female-room-106-r10",
+        "roomId": "female-room-106",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-106-9-0",
+          "seed-female-room-106-9-1",
+          "seed-female-room-106-9-2"
+        ]
+      }
+    ],
+    "female-room-201": [
+      {
+        "id": "female-room-201-r1",
+        "roomId": "female-room-201",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-201-r2",
+        "roomId": "female-room-201",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-1-0",
+          "seed-female-room-201-1-1",
+          "seed-female-room-201-1-2",
+          "seed-female-room-201-1-3",
+          "seed-female-room-201-1-4",
+          "seed-female-room-201-1-5",
+          "seed-female-room-201-1-6"
+        ]
+      },
+      {
+        "id": "female-room-201-r3",
+        "roomId": "female-room-201",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-2-0",
+          "seed-female-room-201-2-1"
+        ]
+      },
+      {
+        "id": "female-room-201-r4",
+        "roomId": "female-room-201",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-3-0",
+          "seed-female-room-201-3-1",
+          "seed-female-room-201-3-2",
+          "seed-female-room-201-3-3",
+          "seed-female-room-201-3-4",
+          "seed-female-room-201-3-5",
+          "seed-female-room-201-3-6",
+          "seed-female-room-201-3-7",
+          "seed-female-room-201-3-8"
+        ]
+      },
+      {
+        "id": "female-room-201-r5",
+        "roomId": "female-room-201",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-4-0",
+          "seed-female-room-201-4-1",
+          "seed-female-room-201-4-2",
+          "seed-female-room-201-4-3"
+        ]
+      },
+      {
+        "id": "female-room-201-r6",
+        "roomId": "female-room-201",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-5-0",
+          "seed-female-room-201-5-1",
+          "seed-female-room-201-5-2",
+          "seed-female-room-201-5-3",
+          "seed-female-room-201-5-4",
+          "seed-female-room-201-5-5",
+          "seed-female-room-201-5-6",
+          "seed-female-room-201-5-7",
+          "seed-female-room-201-5-8",
+          "seed-female-room-201-5-9",
+          "seed-female-room-201-5-10"
+        ]
+      },
+      {
+        "id": "female-room-201-r7",
+        "roomId": "female-room-201",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-6-0",
+          "seed-female-room-201-6-1",
+          "seed-female-room-201-6-2",
+          "seed-female-room-201-6-3",
+          "seed-female-room-201-6-4",
+          "seed-female-room-201-6-5"
+        ]
+      },
+      {
+        "id": "female-room-201-r8",
+        "roomId": "female-room-201",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-7-0"
+        ]
+      },
+      {
+        "id": "female-room-201-r9",
+        "roomId": "female-room-201",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-8-0",
+          "seed-female-room-201-8-1",
+          "seed-female-room-201-8-2",
+          "seed-female-room-201-8-3",
+          "seed-female-room-201-8-4",
+          "seed-female-room-201-8-5",
+          "seed-female-room-201-8-6",
+          "seed-female-room-201-8-7"
+        ]
+      },
+      {
+        "id": "female-room-201-r10",
+        "roomId": "female-room-201",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-9-0",
+          "seed-female-room-201-9-1",
+          "seed-female-room-201-9-2"
+        ]
+      },
+      {
+        "id": "female-room-201-r11",
+        "roomId": "female-room-201",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-06T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-201-10-0",
+          "seed-female-room-201-10-1",
+          "seed-female-room-201-10-2",
+          "seed-female-room-201-10-3",
+          "seed-female-room-201-10-4",
+          "seed-female-room-201-10-5",
+          "seed-female-room-201-10-6",
+          "seed-female-room-201-10-7",
+          "seed-female-room-201-10-8",
+          "seed-female-room-201-10-9"
+        ]
+      }
+    ],
+    "female-room-202": [
+      {
+        "id": "female-room-202-r1",
+        "roomId": "female-room-202",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-30T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-202-r2",
+        "roomId": "female-room-202",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-1-0",
+          "seed-female-room-202-1-1",
+          "seed-female-room-202-1-2",
+          "seed-female-room-202-1-3",
+          "seed-female-room-202-1-4",
+          "seed-female-room-202-1-5",
+          "seed-female-room-202-1-6"
+        ]
+      },
+      {
+        "id": "female-room-202-r3",
+        "roomId": "female-room-202",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-2-0",
+          "seed-female-room-202-2-1"
+        ]
+      },
+      {
+        "id": "female-room-202-r4",
+        "roomId": "female-room-202",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-3-0",
+          "seed-female-room-202-3-1",
+          "seed-female-room-202-3-2",
+          "seed-female-room-202-3-3",
+          "seed-female-room-202-3-4",
+          "seed-female-room-202-3-5",
+          "seed-female-room-202-3-6",
+          "seed-female-room-202-3-7",
+          "seed-female-room-202-3-8"
+        ]
+      },
+      {
+        "id": "female-room-202-r5",
+        "roomId": "female-room-202",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-4-0",
+          "seed-female-room-202-4-1",
+          "seed-female-room-202-4-2",
+          "seed-female-room-202-4-3"
+        ]
+      },
+      {
+        "id": "female-room-202-r6",
+        "roomId": "female-room-202",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-5-0",
+          "seed-female-room-202-5-1",
+          "seed-female-room-202-5-2",
+          "seed-female-room-202-5-3",
+          "seed-female-room-202-5-4",
+          "seed-female-room-202-5-5",
+          "seed-female-room-202-5-6",
+          "seed-female-room-202-5-7",
+          "seed-female-room-202-5-8",
+          "seed-female-room-202-5-9",
+          "seed-female-room-202-5-10"
+        ]
+      },
+      {
+        "id": "female-room-202-r7",
+        "roomId": "female-room-202",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-6-0",
+          "seed-female-room-202-6-1",
+          "seed-female-room-202-6-2",
+          "seed-female-room-202-6-3",
+          "seed-female-room-202-6-4",
+          "seed-female-room-202-6-5"
+        ]
+      },
+      {
+        "id": "female-room-202-r8",
+        "roomId": "female-room-202",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-7-0"
+        ]
+      },
+      {
+        "id": "female-room-202-r9",
+        "roomId": "female-room-202",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-8-0",
+          "seed-female-room-202-8-1",
+          "seed-female-room-202-8-2",
+          "seed-female-room-202-8-3",
+          "seed-female-room-202-8-4",
+          "seed-female-room-202-8-5",
+          "seed-female-room-202-8-6",
+          "seed-female-room-202-8-7"
+        ]
+      },
+      {
+        "id": "female-room-202-r10",
+        "roomId": "female-room-202",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-9-0",
+          "seed-female-room-202-9-1",
+          "seed-female-room-202-9-2"
+        ]
+      },
+      {
+        "id": "female-room-202-r11",
+        "roomId": "female-room-202",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-10-0",
+          "seed-female-room-202-10-1",
+          "seed-female-room-202-10-2",
+          "seed-female-room-202-10-3",
+          "seed-female-room-202-10-4",
+          "seed-female-room-202-10-5",
+          "seed-female-room-202-10-6",
+          "seed-female-room-202-10-7",
+          "seed-female-room-202-10-8",
+          "seed-female-room-202-10-9"
+        ]
+      },
+      {
+        "id": "female-room-202-r12",
+        "roomId": "female-room-202",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 5,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-202-11-0",
+          "seed-female-room-202-11-1",
+          "seed-female-room-202-11-2",
+          "seed-female-room-202-11-3",
+          "seed-female-room-202-11-4"
+        ]
+      }
+    ],
+    "female-room-203": [
+      {
+        "id": "female-room-203-r1",
+        "roomId": "female-room-203",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-29T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-203-r2",
+        "roomId": "female-room-203",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-1-0",
+          "seed-female-room-203-1-1",
+          "seed-female-room-203-1-2",
+          "seed-female-room-203-1-3",
+          "seed-female-room-203-1-4",
+          "seed-female-room-203-1-5",
+          "seed-female-room-203-1-6"
+        ]
+      },
+      {
+        "id": "female-room-203-r3",
+        "roomId": "female-room-203",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-2-0",
+          "seed-female-room-203-2-1"
+        ]
+      },
+      {
+        "id": "female-room-203-r4",
+        "roomId": "female-room-203",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-3-0",
+          "seed-female-room-203-3-1",
+          "seed-female-room-203-3-2",
+          "seed-female-room-203-3-3",
+          "seed-female-room-203-3-4",
+          "seed-female-room-203-3-5",
+          "seed-female-room-203-3-6",
+          "seed-female-room-203-3-7",
+          "seed-female-room-203-3-8"
+        ]
+      },
+      {
+        "id": "female-room-203-r5",
+        "roomId": "female-room-203",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-4-0",
+          "seed-female-room-203-4-1",
+          "seed-female-room-203-4-2",
+          "seed-female-room-203-4-3"
+        ]
+      },
+      {
+        "id": "female-room-203-r6",
+        "roomId": "female-room-203",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-5-0",
+          "seed-female-room-203-5-1",
+          "seed-female-room-203-5-2",
+          "seed-female-room-203-5-3",
+          "seed-female-room-203-5-4",
+          "seed-female-room-203-5-5",
+          "seed-female-room-203-5-6",
+          "seed-female-room-203-5-7",
+          "seed-female-room-203-5-8",
+          "seed-female-room-203-5-9",
+          "seed-female-room-203-5-10"
+        ]
+      },
+      {
+        "id": "female-room-203-r7",
+        "roomId": "female-room-203",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-6-0",
+          "seed-female-room-203-6-1",
+          "seed-female-room-203-6-2",
+          "seed-female-room-203-6-3",
+          "seed-female-room-203-6-4",
+          "seed-female-room-203-6-5"
+        ]
+      },
+      {
+        "id": "female-room-203-r8",
+        "roomId": "female-room-203",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-203-7-0"
+        ]
+      }
+    ],
+    "female-room-204": [
+      {
+        "id": "female-room-204-r1",
+        "roomId": "female-room-204",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-28T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-204-r2",
+        "roomId": "female-room-204",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-1-0",
+          "seed-female-room-204-1-1",
+          "seed-female-room-204-1-2",
+          "seed-female-room-204-1-3",
+          "seed-female-room-204-1-4",
+          "seed-female-room-204-1-5",
+          "seed-female-room-204-1-6"
+        ]
+      },
+      {
+        "id": "female-room-204-r3",
+        "roomId": "female-room-204",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-2-0",
+          "seed-female-room-204-2-1"
+        ]
+      },
+      {
+        "id": "female-room-204-r4",
+        "roomId": "female-room-204",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-3-0",
+          "seed-female-room-204-3-1",
+          "seed-female-room-204-3-2",
+          "seed-female-room-204-3-3",
+          "seed-female-room-204-3-4",
+          "seed-female-room-204-3-5",
+          "seed-female-room-204-3-6",
+          "seed-female-room-204-3-7",
+          "seed-female-room-204-3-8"
+        ]
+      },
+      {
+        "id": "female-room-204-r5",
+        "roomId": "female-room-204",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-4-0",
+          "seed-female-room-204-4-1",
+          "seed-female-room-204-4-2",
+          "seed-female-room-204-4-3"
+        ]
+      },
+      {
+        "id": "female-room-204-r6",
+        "roomId": "female-room-204",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-5-0",
+          "seed-female-room-204-5-1",
+          "seed-female-room-204-5-2",
+          "seed-female-room-204-5-3",
+          "seed-female-room-204-5-4",
+          "seed-female-room-204-5-5",
+          "seed-female-room-204-5-6",
+          "seed-female-room-204-5-7",
+          "seed-female-room-204-5-8",
+          "seed-female-room-204-5-9",
+          "seed-female-room-204-5-10"
+        ]
+      },
+      {
+        "id": "female-room-204-r7",
+        "roomId": "female-room-204",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-6-0",
+          "seed-female-room-204-6-1",
+          "seed-female-room-204-6-2",
+          "seed-female-room-204-6-3",
+          "seed-female-room-204-6-4",
+          "seed-female-room-204-6-5"
+        ]
+      },
+      {
+        "id": "female-room-204-r8",
+        "roomId": "female-room-204",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-7-0"
+        ]
+      },
+      {
+        "id": "female-room-204-r9",
+        "roomId": "female-room-204",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-204-8-0",
+          "seed-female-room-204-8-1",
+          "seed-female-room-204-8-2",
+          "seed-female-room-204-8-3",
+          "seed-female-room-204-8-4",
+          "seed-female-room-204-8-5",
+          "seed-female-room-204-8-6",
+          "seed-female-room-204-8-7"
+        ]
+      }
+    ],
+    "female-room-205": [
+      {
+        "id": "female-room-205-r1",
+        "roomId": "female-room-205",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-27T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-205-r2",
+        "roomId": "female-room-205",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-25T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-1-0",
+          "seed-female-room-205-1-1",
+          "seed-female-room-205-1-2",
+          "seed-female-room-205-1-3",
+          "seed-female-room-205-1-4",
+          "seed-female-room-205-1-5",
+          "seed-female-room-205-1-6"
+        ]
+      },
+      {
+        "id": "female-room-205-r3",
+        "roomId": "female-room-205",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-23T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-2-0",
+          "seed-female-room-205-2-1"
+        ]
+      },
+      {
+        "id": "female-room-205-r4",
+        "roomId": "female-room-205",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-21T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-3-0",
+          "seed-female-room-205-3-1",
+          "seed-female-room-205-3-2",
+          "seed-female-room-205-3-3",
+          "seed-female-room-205-3-4",
+          "seed-female-room-205-3-5",
+          "seed-female-room-205-3-6",
+          "seed-female-room-205-3-7",
+          "seed-female-room-205-3-8"
+        ]
+      },
+      {
+        "id": "female-room-205-r5",
+        "roomId": "female-room-205",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-19T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-4-0",
+          "seed-female-room-205-4-1",
+          "seed-female-room-205-4-2",
+          "seed-female-room-205-4-3"
+        ]
+      },
+      {
+        "id": "female-room-205-r6",
+        "roomId": "female-room-205",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-17T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-5-0",
+          "seed-female-room-205-5-1",
+          "seed-female-room-205-5-2",
+          "seed-female-room-205-5-3",
+          "seed-female-room-205-5-4",
+          "seed-female-room-205-5-5",
+          "seed-female-room-205-5-6",
+          "seed-female-room-205-5-7",
+          "seed-female-room-205-5-8",
+          "seed-female-room-205-5-9",
+          "seed-female-room-205-5-10"
+        ]
+      },
+      {
+        "id": "female-room-205-r7",
+        "roomId": "female-room-205",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-15T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-6-0",
+          "seed-female-room-205-6-1",
+          "seed-female-room-205-6-2",
+          "seed-female-room-205-6-3",
+          "seed-female-room-205-6-4",
+          "seed-female-room-205-6-5"
+        ]
+      },
+      {
+        "id": "female-room-205-r8",
+        "roomId": "female-room-205",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-13T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-7-0"
+        ]
+      },
+      {
+        "id": "female-room-205-r9",
+        "roomId": "female-room-205",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-11T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-8-0",
+          "seed-female-room-205-8-1",
+          "seed-female-room-205-8-2",
+          "seed-female-room-205-8-3",
+          "seed-female-room-205-8-4",
+          "seed-female-room-205-8-5",
+          "seed-female-room-205-8-6",
+          "seed-female-room-205-8-7"
+        ]
+      },
+      {
+        "id": "female-room-205-r10",
+        "roomId": "female-room-205",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-09T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-205-9-0",
+          "seed-female-room-205-9-1",
+          "seed-female-room-205-9-2"
+        ]
+      }
+    ],
+    "female-room-206": [
+      {
+        "id": "female-room-206-r1",
+        "roomId": "female-room-206",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 0,
+        "helpedByMe": false,
+        "createdAt": "2026-05-26T00:00:00.000Z",
+        "helpfulBy": []
+      },
+      {
+        "id": "female-room-206-r2",
+        "roomId": "female-room-206",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 7,
+        "helpedByMe": false,
+        "createdAt": "2026-05-24T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-1-0",
+          "seed-female-room-206-1-1",
+          "seed-female-room-206-1-2",
+          "seed-female-room-206-1-3",
+          "seed-female-room-206-1-4",
+          "seed-female-room-206-1-5",
+          "seed-female-room-206-1-6"
+        ]
+      },
+      {
+        "id": "female-room-206-r3",
+        "roomId": "female-room-206",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 2,
+        "helpedByMe": false,
+        "createdAt": "2026-05-22T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-2-0",
+          "seed-female-room-206-2-1"
+        ]
+      },
+      {
+        "id": "female-room-206-r4",
+        "roomId": "female-room-206",
+        "authorName": "최민준",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 9,
+        "helpedByMe": false,
+        "createdAt": "2026-05-20T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-3-0",
+          "seed-female-room-206-3-1",
+          "seed-female-room-206-3-2",
+          "seed-female-room-206-3-3",
+          "seed-female-room-206-3-4",
+          "seed-female-room-206-3-5",
+          "seed-female-room-206-3-6",
+          "seed-female-room-206-3-7",
+          "seed-female-room-206-3-8"
+        ]
+      },
+      {
+        "id": "female-room-206-r5",
+        "roomId": "female-room-206",
+        "authorName": "정하늘",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 4,
+        "helpedByMe": false,
+        "createdAt": "2026-05-18T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-4-0",
+          "seed-female-room-206-4-1",
+          "seed-female-room-206-4-2",
+          "seed-female-room-206-4-3"
+        ]
+      },
+      {
+        "id": "female-room-206-r6",
+        "roomId": "female-room-206",
+        "authorName": "윤지우",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "책상 조명이 밝아서 공부하기 좋아요. 콘센트 위치도 적당하고 와이파이도 잘 잡힙니다.",
+        "helpfulCount": 11,
+        "helpedByMe": false,
+        "createdAt": "2026-05-16T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-5-0",
+          "seed-female-room-206-5-1",
+          "seed-female-room-206-5-2",
+          "seed-female-room-206-5-3",
+          "seed-female-room-206-5-4",
+          "seed-female-room-206-5-5",
+          "seed-female-room-206-5-6",
+          "seed-female-room-206-5-7",
+          "seed-female-room-206-5-8",
+          "seed-female-room-206-5-9",
+          "seed-female-room-206-5-10"
+        ]
+      },
+      {
+        "id": "female-room-206-r7",
+        "roomId": "female-room-206",
+        "authorName": "강시우",
+        "authorAvatarUrl": null,
+        "rating": 1,
+        "content": "창문이 커서 낮에 햇빛이 잘 들어와요. 방이 답답하지 않고 생각보다 밝아서 좋았습니다. 복도 끝쪽이라 생활할 때 조용한 편이에요.",
+        "helpfulCount": 6,
+        "helpedByMe": false,
+        "createdAt": "2026-05-14T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-6-0",
+          "seed-female-room-206-6-1",
+          "seed-female-room-206-6-2",
+          "seed-female-room-206-6-3",
+          "seed-female-room-206-6-4",
+          "seed-female-room-206-6-5"
+        ]
+      },
+      {
+        "id": "female-room-206-r8",
+        "roomId": "female-room-206",
+        "authorName": "한예린",
+        "authorAvatarUrl": null,
+        "rating": 3,
+        "content": "수납공간이 넉넉해서 짐 정리하기 편해요. 룸메이트랑 지내기에도 공간이 충분합니다. 전반적으로 만족도가 높은 방이에요.",
+        "helpfulCount": 1,
+        "helpedByMe": false,
+        "createdAt": "2026-05-12T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-7-0"
+        ]
+      },
+      {
+        "id": "female-room-206-r9",
+        "roomId": "female-room-206",
+        "authorName": "박지연",
+        "authorAvatarUrl": null,
+        "rating": 5,
+        "content": "밤에 가끔 복도 소음이 들리긴 하지만 크게 신경 쓰이는 정도는 아니에요. 온수도 잘 나오고 청소 상태도 깔끔합니다.",
+        "helpfulCount": 8,
+        "helpedByMe": false,
+        "createdAt": "2026-05-10T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-8-0",
+          "seed-female-room-206-8-1",
+          "seed-female-room-206-8-2",
+          "seed-female-room-206-8-3",
+          "seed-female-room-206-8-4",
+          "seed-female-room-206-8-5",
+          "seed-female-room-206-8-6",
+          "seed-female-room-206-8-7"
+        ]
+      },
+      {
+        "id": "female-room-206-r10",
+        "roomId": "female-room-206",
+        "authorName": "김도현",
+        "authorAvatarUrl": null,
+        "rating": 2,
+        "content": "난방이 잘 되어서 겨울에도 따뜻하게 지냈어요. 위치가 편리해서 강의실까지 이동이 빠릅니다.",
+        "helpfulCount": 3,
+        "helpedByMe": false,
+        "createdAt": "2026-05-08T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-9-0",
+          "seed-female-room-206-9-1",
+          "seed-female-room-206-9-2"
+        ]
+      },
+      {
+        "id": "female-room-206-r11",
+        "roomId": "female-room-206",
+        "authorName": "이서윤",
+        "authorAvatarUrl": null,
+        "rating": 4,
+        "content": "벌레가 거의 없어서 좋았어요. 다만 환기를 자주 해줘야 하는 점은 참고하세요. 그래도 추천하는 방입니다.",
+        "helpfulCount": 10,
+        "helpedByMe": false,
+        "createdAt": "2026-05-06T00:00:00.000Z",
+        "helpfulBy": [
+          "seed-female-room-206-10-0",
+          "seed-female-room-206-10-1",
+          "seed-female-room-206-10-2",
+          "seed-female-room-206-10-3",
+          "seed-female-room-206-10-4",
+          "seed-female-room-206-10-5",
+          "seed-female-room-206-10-6",
+          "seed-female-room-206-10-7",
+          "seed-female-room-206-10-8",
+          "seed-female-room-206-10-9"
+        ]
+      }
+    ]
+  },
+  "usersByEmail": {}
+}

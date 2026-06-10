@@ -47,7 +47,11 @@ export default function Signup() {
     mutationFn: () => authApi.requestEmailCode(email),
     onSuccess: (res) => {
       setCountdown(res.ttl ?? 300);
-      toast.success('인증코드를 전송했습니다.');
+      if (res.sent) {
+        toast.success('인증코드를 전송했습니다.');
+      } else {
+        toast.show('SMTP 설정이 없어 현재는 서버 콘솔에만 인증코드가 출력됩니다.', 'info');
+      }
     },
     onError: (err: ApiError) => toast.error(err.message),
   });

@@ -18,6 +18,8 @@ export const authApi = {
   verifyCode: (email: string, code: string) =>
     apiClient.post<{ verified: boolean }>('/api/auth/verify-code', { email, code }).then((r) => r.data),
 
+  me: () => apiClient.get<{ user: AuthResponse['user'] }>('/api/auth/me').then((r) => r.data),
+
   signup: (input: SignupInput) =>
     apiClient.post<AuthResponse>('/api/auth/signup', input).then((r) => r.data),
 
