@@ -34,6 +34,13 @@ const Title = styled.div`
   flex-wrap: wrap;
 `;
 
+const KeywordRow = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+`;
+
 const Name = styled.h4`
   font-size: ${({ theme }) => theme.font.size.base};
   font-weight: ${({ theme }) => theme.font.weight.bold};
@@ -77,9 +84,16 @@ function CompareCardBase({ room }: { room: RoomSummary }) {
           ))}
         </TagList>
       </Title>
+      {room.previewKeywords.length > 0 && (
+        <KeywordRow>
+          {room.previewKeywords.slice(0, 5).map((keyword) => (
+            <Tag key={keyword} label={keyword} tone="light" />
+          ))}
+        </KeywordRow>
+      )}
       <Stats>
         <Stat>
-          <StarRating value={1} size={18} />
+          <StarRating value={room.rating} size={18} />
           {room.rating.toFixed(1)}
         </Stat>
         <Stat>

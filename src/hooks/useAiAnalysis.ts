@@ -65,8 +65,15 @@ export function useAiAnalysis(
   // 분석은 방(roomId)과 리뷰 개수에만 의존 — 정렬만 바뀌면 재호출하지 않음(비용 절감).
   const signature = enabled && roomId ? `${roomId}:${reviews?.length ?? 0}` : '';
   useEffect(() => {
-    if (signature) start();
-    return () => abortRef.current?.abort();
+    if (!signature) return;
+    const delayMs = import.meta.env.DEV ? 400 : 0;
+    const timer = window.setTimeout(() => {
+      start();
+    }, delayMs);
+    return () => {
+      window.clearTimeout(timer);
+      abortRef.current?.abort();
+    };
   }, [signature, start]);
 
   return { analysis, status, error, retry: start };

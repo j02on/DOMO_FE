@@ -50,7 +50,7 @@ export function RatingHistogram({ rating, distribution, total }: Props) {
     <Block>
       <Summary>
         <Score>
-          <StarRating value={1} size={22} />
+          <StarRating value={rating} size={22} />
           {rating.toFixed(1)}
         </Score>
         <Total>총 {total}건</Total>

@@ -15,6 +15,7 @@ export interface RoomSummary {
   tags: RoomTag[];
   rating: number; // 평균 별점 (0~5)
   positiveRate: number; // 긍정 비율 (0~100)
+  previewKeywords: string[];
 }
 
 export interface RoomTag {
@@ -25,6 +26,7 @@ export interface RoomTag {
 /** 방 상세 정보 */
 export interface RoomDetail extends RoomSummary {
   imageUrl: string | null;
+  imageUrls: string[];
   reviewCount: number;
 }
 
@@ -75,6 +77,7 @@ export interface RoomAnalysis {
   roomId: string;
   totalReviews: number;
   positiveRate: number; // 긍정 %
+  neutralRate: number; // 중립 %
   negativeRate: number; // 부정 %
   ratingDistribution: RatingDistribution[];
   pros: string[]; // 3줄 장점 요약

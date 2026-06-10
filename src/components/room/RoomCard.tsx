@@ -35,6 +35,13 @@ const Meta = styled.div`
   flex-wrap: wrap;
 `;
 
+const KeywordRow = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+`;
+
 const Name = styled.h3`
   font-size: ${({ theme }) => theme.font.size.lg};
   font-weight: ${({ theme }) => theme.font.weight.bold};
@@ -57,6 +64,13 @@ function RoomCardBase({ room }: { room: RoomSummary }) {
           ))}
         </TagList>
       </Meta>
+      {room.previewKeywords.length > 0 && (
+        <KeywordRow>
+          {room.previewKeywords.slice(0, 5).map((keyword) => (
+            <Tag key={keyword} label={keyword} tone="light" />
+          ))}
+        </KeywordRow>
+      )}
     </Card>
   );
 }

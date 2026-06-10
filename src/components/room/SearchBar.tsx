@@ -52,7 +52,7 @@ export function SearchBar({
   onChange,
   onSubmit,
   onFocus,
-  placeholder = '검색어를 입력하세요...',
+  placeholder = '방 이름, 호실, 키워드를 검색하세요...',
 }: SearchBarProps) {
   function handleSubmit(e: FormEvent) {
     e.preventDefault();

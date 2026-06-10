@@ -1,9 +1,19 @@
 import styled from '@emotion/styled';
 import { useTheme } from '@emotion/react';
-import { Bar, BarChart, Cell, LabelList, ResponsiveContainer, XAxis, YAxis } from 'recharts';
+import {
+  Bar,
+  BarChart,
+  Cell,
+  LabelList,
+  ResponsiveContainer,
+  XAxis,
+  YAxis,
+} from 'recharts';
+import { EmptyState } from '../common/StateView';
 
 interface Props {
   positiveRate: number;
+  neutralRate: number;
   negativeRate: number;
   total: number;
 }
@@ -30,11 +40,32 @@ const Total = styled.div`
   color: ${({ theme }) => theme.color.textMuted};
 `;
 
-/** 긍정/부정 비율 시각화 (README 기능 3) */
-export function SentimentBarChart({ positiveRate, negativeRate, total }: Props) {
+const Note = styled.div`
+  margin-top: 10px;
+  font-size: ${({ theme }) => theme.font.size.xs};
+  color: ${({ theme }) => theme.color.textMuted};
+  line-height: 1.4;
+`;
+
+/** 리뷰 문장 내용 기준 긍정/중립/부정 비율 시각화 */
+export function SentimentBarChart({
+  positiveRate,
+  neutralRate,
+  negativeRate,
+  total,
+}: Props) {
+  if (total === 0) {
+    return (
+      <EmptyState
+        title="아직 데이터가 없다"
+        description="리뷰가 쌓이면 긍정/부정 비율이 표시돼요."
+      />
+    );
+  }
   const theme = useTheme();
   const data = [
     { name: '긍정', value: positiveRate, fill: theme.color.positive },
+    { name: '중립', value: neutralRate, fill: theme.color.histogramSoft },
     { name: '부정', value: negativeRate, fill: theme.color.negative },
   ];
 
@@ -44,9 +75,13 @@ export function SentimentBarChart({ positiveRate, negativeRate, total }: Props) 
         <Big>{positiveRate}%</Big>
         <Total>총 {total}건</Total>
       </Summary>
-      <div style={{ width: 130, height: 130 }}>
+      <div style={{ width: 180, height: 130 }}>
         <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={data} margin={{ top: 22, right: 8, left: 8, bottom: 4 }} barCategoryGap="28%">
+          <BarChart
+            data={data}
+            margin={{ top: 22, right: 8, left: 8, bottom: 4 }}
+            barCategoryGap="28%"
+          >
             <XAxis
               dataKey="name"
               axisLine={false}
@@ -59,7 +94,11 @@ export function SentimentBarChart({ positiveRate, negativeRate, total }: Props) 
                 dataKey="value"
                 position="top"
                 formatter={(v: number) => `${v}%`}
-                style={{ fontSize: 12, fontWeight: 700, fill: theme.color.text }}
+                style={{
+                  fontSize: 12,
+                  fontWeight: 700,
+                  fill: theme.color.text,
+                }}
               />
               {data.map((d) => (
                 <Cell key={d.name} fill={d.fill} />
@@ -68,6 +107,7 @@ export function SentimentBarChart({ positiveRate, negativeRate, total }: Props) 
           </BarChart>
         </ResponsiveContainer>
       </div>
+      <Note>리뷰 문장 안의 표현을 보고 긍정·중립·부정으로 나눠요.</Note>
     </Block>
   );
 }

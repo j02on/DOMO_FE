@@ -1,5 +1,3 @@
-import { getToken } from '../client';
-
 export interface StreamHandlers {
   onToken: (text: string) => void;
   onDone?: () => void;
@@ -36,12 +34,11 @@ export async function streamPost(
 
   while (true) {
     try {
-      const token = getToken();
       const res = await fetch(url, {
         method: 'POST',
+        credentials: 'include',
         headers: {
           'Content-Type': 'application/json',
-          ...(token ? { Authorization: `Bearer ${token}` } : {}),
         },
         body: JSON.stringify(body),
         signal: handlers.signal,

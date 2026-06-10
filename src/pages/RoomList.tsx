@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import styled from '@emotion/styled';
 import type { Gender } from '@/types';
 import { useRooms } from '@/hooks/useRooms';
@@ -9,6 +9,7 @@ import { SearchBar } from '@/components/room/SearchBar';
 import { RecentSearchChips } from '@/components/room/RecentSearchChips';
 import { RoomCard } from '@/components/room/RoomCard';
 import { EmptyState, ErrorState } from '@/components/common/StateView';
+import { Button } from '@/components/common/Button';
 import { media } from '@/styles/theme';
 
 const Layout = styled.div`
@@ -51,6 +52,13 @@ const Grid = styled.div`
   }
 `;
 
+const Pager = styled.div`
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+`;
+
 const SkeletonCard = styled.div`
   aspect-ratio: 4 / 3;
   border-radius: ${({ theme }) => theme.radius.lg};
@@ -71,13 +79,19 @@ export default function RoomList() {
   const [gender, setGender] = useState<Gender>('male');
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
+  const [page, setPage] = useState(1);
   const debouncedQuery = useDebounce(query, 350);
   const recent = useRecentSearch();
 
   const { data, isLoading, isError, refetch } = useRooms({
     gender,
     q: debouncedQuery || undefined,
+    page,
   });
+
+  useEffect(() => {
+    setPage(1);
+  }, [gender, debouncedQuery]);
 
   const showRecent = focused && query.length === 0 && recent.items.length > 0;
   const rooms = data?.items ?? [];
@@ -88,6 +102,7 @@ export default function RoomList() {
     setQuery(term);
     recent.add(term);
     setFocused(false);
+    setPage(1);
   }
 
   return (
@@ -127,6 +142,22 @@ export default function RoomList() {
               <RoomCard key={room.id} room={room} />
             ))}
           </Grid>
+        )}
+
+        {!isLoading && !isError && data && data.total > 0 && (
+          <Pager>
+            <Button variant="secondary" size="sm" disabled={page <= 1} onClick={() => setPage((p) => Math.max(1, p - 1))}>
+              이전
+            </Button>
+            <Button
+              variant="secondary"
+              size="sm"
+              disabled={!data.hasNext}
+              onClick={() => setPage((p) => (data.hasNext ? p + 1 : p))}
+            >
+              다음
+            </Button>
+          </Pager>
         )}
       </Content>
     </Layout>

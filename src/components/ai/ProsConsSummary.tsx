@@ -1,6 +1,7 @@
 import styled from '@emotion/styled';
 import { media } from '@/styles/theme';
 import { LoadingDots } from '../common/LoadingDots';
+import { EmptyState } from '../common/StateView';
 
 interface Props {
   pros: string[];
@@ -72,6 +73,9 @@ function Column({ tone, title, items, loading }: { tone: 'pros' | 'cons'; title:
 
 /** AI 3줄 장단점 자동 요약 (README 기능 4) */
 export function ProsConsSummary({ pros, cons, loading }: Props) {
+  if (!loading && pros.length === 0 && cons.length === 0) {
+    return <EmptyState title="아직 데이터가 없다" description="리뷰가 쌓이면 장단점 3줄 요약이 표시돼요." />;
+  }
   return (
     <Grid>
       <Column tone="pros" title="장점" items={pros} loading={loading} />

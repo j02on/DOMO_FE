@@ -1,5 +1,6 @@
 import styled from '@emotion/styled';
 import type { KeywordExtract as Keyword } from '@/types';
+import { EmptyState } from '../common/StateView';
 
 interface Props {
   keywords: Keyword[];
@@ -55,12 +56,14 @@ const Quote = styled.p`
 
 /** 키워드별 리뷰 문장 추출 (README 기능 5) */
 export function KeywordExtractList({ keywords }: Props) {
-  if (keywords.length === 0) return null;
+  if (keywords.length === 0) {
+    return <EmptyState title="아직 데이터가 없다" description="리뷰가 쌓이면 키워드별 문장 추출이 표시돼요." />;
+  }
   return (
     <Section>
       <Title>키워드별 리뷰</Title>
       <List>
-        {keywords.map((k, i) => (
+        {keywords.slice(0, 5).map((k, i) => (
           <Row key={`${k.keyword}-${i}`}>
             <KeywordChip>{k.keyword}</KeywordChip>
             <Quote>{k.quote}</Quote>

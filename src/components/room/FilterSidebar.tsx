@@ -48,8 +48,11 @@ const Radio = styled.span<{ $checked: boolean }>`
   display: flex;
   align-items: center;
   justify-content: center;
-  background: ${({ theme, $checked }) => ($checked ? theme.color.primary : theme.color.inputBg)};
-  border: 1.5px solid ${({ theme, $checked }) => ($checked ? theme.color.primary : theme.color.borderStrong)};
+  background: ${({ theme, $checked }) =>
+    $checked ? theme.color.primary : theme.color.inputBg};
+  border: 1.5px solid
+    ${({ theme, $checked }) =>
+      $checked ? theme.color.primary : theme.color.borderStrong};
   transition: all 0.15s ease;
   color: #fff;
   &::after {

@@ -5,6 +5,7 @@ const API_BASE = import.meta.env.VITE_API_BASE_URL || '';
 
 export interface AnalysisUpdate {
   positiveRate?: number;
+  neutralRate?: number;
   negativeRate?: number;
   ratingDistribution?: RatingDistribution[];
   pros: string[];
@@ -47,6 +48,13 @@ export function streamRoomAnalysis(
         if (!Number.isNaN(p)) {
           state.positiveRate = p;
           state.negativeRate = 100 - p;
+        }
+        break;
+      }
+      case 'NEUTRAL': {
+        const n = Number(value);
+        if (!Number.isNaN(n)) {
+          state.neutralRate = n;
         }
         break;
       }
@@ -101,22 +109,20 @@ export function streamRoomAnalysis(
 export function toRoomAnalysis(
   roomId: string,
   update: AnalysisUpdate,
-  reviews: Pick<Review, 'rating'>[],
+  reviews: Pick<Review, 'rating' | 'content'>[],
 ): RoomAnalysis {
-  const total = reviews.length;
-  const distribution =
-    update.ratingDistribution ??
-    [1, 2, 3, 4, 5].map((score) => ({
-      score: score as RatingDistribution['score'],
-      percentage: total ? Math.round((reviews.filter((r) => r.rating === score).length / total) * 100) : 0,
-    }));
-
   return {
     roomId,
-    totalReviews: total,
+    totalReviews: reviews.length,
     positiveRate: update.positiveRate ?? 0,
+    neutralRate: update.neutralRate ?? 0,
     negativeRate: update.negativeRate ?? 0,
-    ratingDistribution: distribution,
+    ratingDistribution:
+      update.ratingDistribution ??
+      [1, 2, 3, 4, 5].map((score) => ({
+        score: score as RatingDistribution['score'],
+        percentage: 0,
+      })),
     pros: update.pros,
     cons: update.cons,
     keywords: update.keywords,

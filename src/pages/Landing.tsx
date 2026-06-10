@@ -120,8 +120,8 @@ export default function Landing() {
         <Lead>DOMO에서 기숙사 방 리뷰를 확인해 보세요!</Lead>
         <Sub>AI가 수많은 리뷰를 분석해 핵심만 요약해 드려요.</Sub>
         <Actions>
-          <Button size="lg" onClick={() => navigate(ROUTES.rooms)}>
-            방 둘러보기
+          <Button size="lg" onClick={() => navigate(ROUTES.login)}>
+            로그인하고 보기
           </Button>
           <Button size="lg" variant="secondary" onClick={() => navigate(ROUTES.signup)}>
             회원가입

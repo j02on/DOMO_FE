@@ -2,9 +2,9 @@ import { apiClient } from './client';
 import type { CreateReviewInput, Paginated, Review, ReviewSort } from '@/types';
 
 export const reviewApi = {
-  getReviews: (roomId: string, sort: ReviewSort = 'recent') =>
+  getReviews: (roomId: string, sort: ReviewSort = 'recent', keyword?: string) =>
     apiClient
-      .get<Paginated<Review>>(`/api/rooms/${roomId}/reviews`, { params: { sort } })
+      .get<Paginated<Review>>(`/api/rooms/${roomId}/reviews`, { params: { sort, keyword } })
       .then((r) => r.data),
 
   createReview: (roomId: string, input: CreateReviewInput) =>

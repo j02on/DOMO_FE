@@ -38,7 +38,7 @@ const UserName = styled.span`
 `;
 
 export function Header() {
-  const { isAuthenticated, user, logout } = useAuth();
+  const { isAuthenticated, user, logout, isReady } = useAuth();
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
@@ -48,7 +48,7 @@ export function Header() {
   return (
     <Bar>
       <Logo size={24} />
-      {!isAuthPage && (
+      {!isAuthPage && isReady && (
         <Right>
           {isAuthenticated ? (
             <>

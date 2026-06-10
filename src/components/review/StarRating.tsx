@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import styled from '@emotion/styled';
 
 interface StarRatingProps {
@@ -24,18 +24,18 @@ const StarBtn = styled.button<{ $size: number; $editable: boolean }>`
 
 function Star({ fill, size }: { fill: number; size: number }) {
   // fill: 0(빈)~1(꽉) — 부분 채움 지원
-  const id = `star-${Math.random().toString(36).slice(2)}`;
+  const uid = useId();
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       <defs>
-        <linearGradient id={id}>
+        <linearGradient id={uid}>
           <stop offset={`${fill * 100}%`} stopColor="#FFC83B" />
           <stop offset={`${fill * 100}%`} stopColor="#E3E3E3" />
         </linearGradient>
       </defs>
       <path
         d="M12 2.5l2.95 5.98 6.6.96-4.77 4.65 1.13 6.57L12 17.55 6.09 20.63l1.13-6.57L2.45 9.4l6.6-.96L12 2.5Z"
-        fill={`url(#${id})`}
+        fill={`url(#${uid})`}
       />
     </svg>
   );
