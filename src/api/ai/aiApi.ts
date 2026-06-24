@@ -21,7 +21,7 @@ export interface StreamAnalysisHandlers {
 }
 
 /**
- * 서버는 Claude 스트림을 다음 라인 프로토콜의 텍스트로 흘려보냅니다.
+ * 서버는 OpenAI 응답을 다음 라인 프로토콜의 텍스트로 흘려보냅니다.
  *   POSITIVE: 90
  *   DISTRIBUTION: 30,10,20,40,10
  *   PROS: 창가 쪽 햇빛이 잘 들어와요.
@@ -47,7 +47,13 @@ export function streamRoomAnalysis(
         const p = Number(value);
         if (!Number.isNaN(p)) {
           state.positiveRate = p;
-          state.negativeRate = 100 - p;
+        }
+        break;
+      }
+      case 'NEGATIVE': {
+        const n = Number(value);
+        if (!Number.isNaN(n)) {
+          state.negativeRate = n;
         }
         break;
       }
@@ -105,18 +111,53 @@ export function streamRoomAnalysis(
   );
 }
 
+function normalizeSentimentRates(
+  update: AnalysisUpdate,
+  reviews: Pick<Review, 'rating' | 'content'>[],
+) {
+  const total = reviews.length;
+  if (total === 0) {
+    return { positiveRate: 0, neutralRate: 0, negativeRate: 0 };
+  }
+
+  const positiveHints = ['좋', '만족', '괜찮', '편하', '넓', '조용', '깔끔', '쾌적', '안정', '무난', '편리', '밝', '깨끗', '적응', '수월'];
+  const negativeHints = ['아쉽', '불편', '별로', '더럽', '지저분', '냄새', '벌레', '시끄', '좁', '답답', '힘들', '버겁', '대기', '고장', '문제'];
+  const localPositive = Math.round(
+    (reviews.filter((review) => positiveHints.some((hint) => review.content.includes(hint))).length / total) * 100,
+  );
+  const localNegative = Math.round(
+    (reviews.filter((review) => negativeHints.some((hint) => review.content.includes(hint))).length / total) * 100,
+  );
+  const localNeutral = Math.max(0, 100 - localPositive - localNegative);
+
+  let positiveRate = update.positiveRate ?? localPositive;
+  let neutralRate = update.neutralRate ?? localNeutral;
+  let negativeRate = update.negativeRate ?? localNegative;
+
+  const sum = positiveRate + neutralRate + negativeRate;
+  if (sum !== 100 && sum > 0) {
+    const scale = 100 / sum;
+    positiveRate = Math.round(positiveRate * scale);
+    neutralRate = Math.round(neutralRate * scale);
+    negativeRate = Math.max(0, 100 - positiveRate - neutralRate);
+  }
+
+  return { positiveRate, neutralRate, negativeRate };
+}
+
 /** 스트림 결과 → 정식 RoomAnalysis 로 정규화 (분포 누락 시 리뷰에서 계산) */
 export function toRoomAnalysis(
   roomId: string,
   update: AnalysisUpdate,
   reviews: Pick<Review, 'rating' | 'content'>[],
 ): RoomAnalysis {
+  const { positiveRate, neutralRate, negativeRate } = normalizeSentimentRates(update, reviews);
   return {
     roomId,
     totalReviews: reviews.length,
-    positiveRate: update.positiveRate ?? 0,
-    neutralRate: update.neutralRate ?? 0,
-    negativeRate: update.negativeRate ?? 0,
+    positiveRate,
+    neutralRate,
+    negativeRate,
     ratingDistribution:
       update.ratingDistribution ??
       [1, 2, 3, 4, 5].map((score) => ({

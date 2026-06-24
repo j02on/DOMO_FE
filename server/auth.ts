@@ -75,8 +75,13 @@ export function hashPassword(password: string, salt = crypto.randomBytes(16).toS
 }
 
 export function verifyPassword(password: string, salt: string, expectedHash: string): boolean {
-  const { hash } = hashPassword(password, salt);
-  return timingSafeEqual(hash, expectedHash);
+  if (!salt || !expectedHash) return false;
+  try {
+    const { hash } = hashPassword(password, salt);
+    return timingSafeEqual(hash, expectedHash);
+  } catch {
+    return false;
+  }
 }
 
 export const authCookieNames = {

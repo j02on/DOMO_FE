@@ -72,7 +72,7 @@ export interface KeywordExtract {
   quote: string; // "방이 깔끔함"
 }
 
-/** Claude 가 구조화 출력으로 반환하는 방 분석 결과 */
+/** OpenAI 가 구조화 출력으로 반환하는 방 분석 결과 */
 export interface RoomAnalysis {
   roomId: string;
   totalReviews: number;

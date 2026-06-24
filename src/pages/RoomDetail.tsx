@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import styled from '@emotion/styled';
+import { useQueryClient } from '@tanstack/react-query';
 import { useNavigate, useParams } from 'react-router-dom';
 import type { ReviewSort } from '@/types';
 import { useRoom, useCompareRooms } from '@/hooks/useRooms';
@@ -174,6 +175,7 @@ const AiErrorBox = styled.div`
 export default function RoomDetail() {
   const { roomId } = useParams();
   const navigate = useNavigate();
+  const queryClient = useQueryClient();
   const { isAuthenticated } = useAuth();
   const toast = useToast();
   const [sort, setSort] = useState<ReviewSort>('recent');
@@ -199,6 +201,13 @@ export default function RoomDetail() {
   const aiKeywords = ai.analysis?.keywords?.slice(0, 5).map((item) => item.keyword) ?? [];
   const titleKeywords = (aiKeywords.length > 0 ? aiKeywords : roomQuery.data?.previewKeywords ?? []).slice(0, 5);
   const images = roomQuery.data?.imageUrls ?? [];
+
+  useEffect(() => {
+    if (ai.status !== 'done' || !roomId) return;
+    void queryClient.invalidateQueries({ queryKey: ['rooms'] });
+    void queryClient.invalidateQueries({ queryKey: ['rooms', 'detail', roomId] });
+    void queryClient.invalidateQueries({ queryKey: ['rooms', 'compare', roomId] });
+  }, [ai.status, queryClient, roomId]);
 
   useEffect(() => {
     setGalleryIndex(0);

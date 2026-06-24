@@ -40,6 +40,21 @@ const Total = styled.div`
   color: ${({ theme }) => theme.color.textMuted};
 `;
 
+const Rates = styled.div`
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: ${({ theme }) => theme.font.size.xs};
+  color: ${({ theme }) => theme.color.textSub};
+`;
+
+const RateRow = styled.div`
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+`;
+
 const Note = styled.div`
   margin-top: 10px;
   font-size: ${({ theme }) => theme.font.size.xs};
@@ -74,6 +89,20 @@ export function SentimentBarChart({
       <Summary>
         <Big>{positiveRate}%</Big>
         <Total>총 {total}건</Total>
+        <Rates>
+          <RateRow>
+            <span>긍정</span>
+            <strong>{positiveRate}%</strong>
+          </RateRow>
+          <RateRow>
+            <span>중립</span>
+            <strong>{neutralRate}%</strong>
+          </RateRow>
+          <RateRow>
+            <span>부정</span>
+            <strong>{negativeRate}%</strong>
+          </RateRow>
+        </Rates>
       </Summary>
       <div style={{ width: 180, height: 130 }}>
         <ResponsiveContainer width="100%" height="100%">

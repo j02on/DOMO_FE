@@ -25,11 +25,13 @@ import type { Db } from 'mongodb';
 const ROOM_IMAGE = '/images/dorm-room.png';
 const PAGE_SIZE = 12;
 const EMAIL_TTL_SECONDS = 300;
+const ROOM_REVIEW_SEED_BASE = 204;
 
 const ROOM_COLLECTION = 'rooms';
 const REVIEW_COLLECTION = 'reviews';
 const USER_COLLECTION = 'users';
 const VERIFICATION_COLLECTION = 'verifications';
+export const AI_ANALYSIS_CACHE_COLLECTION = 'room_ai_cache';
 const RESET_DB_ON_START = process.env.RESET_DB_ON_START === 'true';
 
 interface StoredReview extends Review {
@@ -78,6 +80,86 @@ const REVIEW_KEYWORDS: ReviewKeyword[] = [
 ];
 
 const SAMPLE_AUTHORS = ['박지연', '김도현', '이서윤', '최민준', '정하늘', '윤지우', '강시우', '한예린'];
+const REVIEW_OPENERS = [
+  '첫 주 생활 기준으로 보면',
+  '아침에 방에 들어가면',
+  '저녁 시간대에 사용해 보면',
+  '시험기간에 지내 보니',
+  '주말 기준으로 말하면',
+  '비가 오는 날에는',
+  '날씨가 더운 날에는',
+  '창문 쪽에 앉아 보면',
+  '룸메이트와 같이 지내면',
+  '청소 직후에 보면',
+  '조명이 켜진 상태에서는',
+  '불을 끄고 쉬어 보면',
+  '샤워를 마친 뒤에는',
+  '통학 전후로는',
+  '늦은 밤에는',
+  '수납을 정리할 때는',
+  '책상에 앉아서 공부하면',
+  '환기를 자주 하면',
+  '겨울철에는',
+  '여름철에는',
+  '새 학기 적응기에는',
+];
+const MALE_ROOM_INTROS = [
+  '창가 쪽 자리라',
+  '복도 끝이라',
+  '책상 위치가 좋아서',
+  '침대 동선이 넓어서',
+  '문 쪽 공간이 깔끔해서',
+  '조명 위치가 잘 잡혀서',
+  '환기하기 편해서',
+  '수납장이 넉넉해서',
+  '침대 높이가 적당해서',
+  '밤에 조용한 편이라',
+  '출입 동선이 단순해서',
+  '주말에 쉬기 좋아서',
+];
+const FEMALE_ROOM_INTROS = [
+  '정돈된 느낌이 강해서',
+  '샤워 동선이 편해서',
+  '수납 공간이 넓어서',
+  '침대 주변이 넉넉해서',
+  '책상 앞 공간이 좋아서',
+  '환기시키기 쉬워서',
+  '햇빛이 잘 들어서',
+  '조용한 분위기라',
+  '정리 습관이 잘 맞아서',
+  '복도 소음이 적어서',
+  '아침 준비가 편해서',
+  '생활 루틴이 안정적이라',
+];
+const MALE_ROOM_NEGATIVES = [
+  '복도 쪽 소리가 밤에 조금 더 들릴 때가 있어요.',
+  '환기를 늦게 하면 공기가 답답해져요.',
+  '청소를 미뤄두면 먼지가 금방 보이는 편이에요.',
+  '샤워 시간대가 겹치면 조금 번잡해요.',
+  '책상 주변이 금방 좁아 보일 수 있어요.',
+  '겨울철에는 바람이 들어와서 조금 추워요.',
+];
+const FEMALE_ROOM_NEGATIVES = [
+  '공용 공간 사용 시간이 겹치면 약간 불편해요.',
+  '수납을 제대로 안 하면 바로 어수선해져요.',
+  '샤워실이 몰리는 시간에는 대기가 생겨요.',
+  '청소를 자주 안 하면 지저분함이 느껴져요.',
+  '밤에는 생활 소음이 살짝 들릴 수 있어요.',
+  '창문 쪽은 계절에 따라 조금 답답해요.',
+];
+const REVIEW_SCENES = [
+  '방 분위기가 꽤 안정적이었어요.',
+  '생각보다 조용해서 집중하기 좋았어요.',
+  '생활 동선이 자연스러워서 편했어요.',
+  '수납과 책상 공간이 적당하게 느껴졌어요.',
+  '청결 상태가 괜찮아서 첫인상이 좋았어요.',
+  '환기를 자주 하면 더 쾌적해졌어요.',
+  '온수나 난방은 기대보다 무난했어요.',
+  '햇빛이 들어오는 시간이 만족스러웠어요.',
+  '공용 공간도 크게 답답하지 않았어요.',
+  '전반적으로 적응하면 편한 구조였어요.',
+  '생활 소음이 적절한 수준으로 느껴졌어요.',
+];
 const MALE_THEMES: RoomTheme[] = [
   {
     previewKeywords: ['햇빛', '조용함'],
@@ -246,6 +328,131 @@ const ROOM_ROOM_NUMBERS = {
   female: [101, 102, 103, 104, 105, 106, 201, 202, 203, 204, 205, 206],
 } as const;
 
+type ReviewMood = 'ultra_clean' | 'clean' | 'mixed_positive' | 'mixed_negative' | 'dirty';
+
+const ROOM_REVIEW_MOODS: Record<number, ReviewMood> = {
+  101: 'clean',
+  102: 'mixed_positive',
+  103: 'dirty',
+  104: 'clean',
+  105: 'mixed_negative',
+  106: 'mixed_positive',
+  201: 'clean',
+  202: 'mixed_positive',
+  203: 'dirty',
+  204: 'clean',
+  205: 'dirty',
+  206: 'mixed_negative',
+  301: 'ultra_clean',
+  302: 'mixed_positive',
+  303: 'dirty',
+  304: 'clean',
+  305: 'mixed_negative',
+  306: 'mixed_positive',
+  501: 'clean',
+  502: 'mixed_positive',
+  503: 'mixed_negative',
+  504: 'clean',
+  505: 'dirty',
+  506: 'mixed_positive',
+};
+
+const REVIEW_MOOD_TEXTS: Record<ReviewMood, { positives: string[]; negatives: string[]; neutrals: string[] }> = {
+  ultra_clean: {
+    positives: [
+      '방이 정말 깨끗해서 들어올 때마다 기분이 좋아요.',
+      '청결 상태가 매우 좋아서 안심하고 지낼 수 있어요.',
+      '먼지가 거의 안 보여서 관리가 잘 느껴져요.',
+      '냄새가 거의 없어서 오래 있어도 쾌적해요.',
+      '정돈이 잘 되어 있어서 생활이 편안해요.',
+      '샤워실과 세면대가 깔끔하게 유지돼요.',
+      '전체적으로 매우 만족스러운 컨디션이에요.',
+    ],
+    negatives: [],
+    neutrals: [],
+  },
+  clean: {
+    positives: [
+      '바닥이 항상 깔끔해서 들어올 때 기분이 좋아요.',
+      '먼지가 거의 안 보여서 청소 스트레스가 적어요.',
+      '샤워실과 세면대가 깨끗하게 유지돼요.',
+      '냄새가 거의 없어서 오래 있어도 쾌적해요.',
+      '침구 주변이 정리돼 있어 생활이 편해요.',
+      '전체적으로 관리가 잘 되어 있어서 안심이 돼요.',
+      '정돈된 느낌이 강해서 오래 지내도 편안해요.',
+    ],
+    negatives: [],
+    neutrals: [
+      '기본 상태가 좋아서 편안하게 지낼 수 있어요.',
+      '평소에도 쾌적하게 생활하기 좋아요.',
+    ],
+  },
+  mixed_positive: {
+    positives: [
+      '전체적으로 정돈된 느낌이 있어서 지내기 편해요.',
+      '햇빛이 잘 들어와서 방이 밝게 느껴져요.',
+      '수납과 책상 공간이 적당해서 정리하기 쉬워요.',
+      '청소를 자주 하면 꽤 쾌적하게 유지돼요.',
+      '룸메이트와 지내도 크게 답답하지 않아요.',
+    ],
+    negatives: [
+      '가끔 먼지가 보여서 한 번씩 손이 가요.',
+      '샤워실이 바쁠 때는 조금 번잡해요.',
+      '환기를 늦게 하면 공기가 약간 무거워요.',
+    ],
+    neutrals: [
+      '장점이 조금 더 강해서 무난하게 만족하는 편이에요.',
+      '생활 루틴에 따라 체감이 달라질 수 있어요.',
+    ],
+  },
+  mixed_negative: {
+    positives: [
+      '동선은 나쁘지 않아서 적응하면 살 만해요.',
+      '책상 쪽은 생각보다 사용하기 편해요.',
+      '햇빛이 드는 시간에는 조금 나아 보여요.',
+      '기본 시설은 완전히 나쁘진 않아요.',
+    ],
+    negatives: [
+      '먼지가 자주 보여서 신경이 많이 쓰여요.',
+      '구석구석이 조금 지저분해서 청소가 필요해요.',
+      '냄새가 남아 있을 때가 있어서 불편해요.',
+      '공용 공간이 겹치는 시간엔 꽤 번잡해요.',
+      '환기를 안 하면 답답함이 빨리 올라와요.',
+    ],
+    neutrals: [
+      '좋고 아쉬운 점이 섞여 있어서 호불호가 있어요.',
+      '컨디션은 관리 여부에 따라 달라져요.',
+    ],
+  },
+  dirty: {
+    positives: [
+      '창가 쪽은 햇빛이 들어와서 그나마 괜찮아요.',
+      '잠깐 머무는 시간에는 버틸 만해요.',
+      '동선은 단순해서 이동은 편해요.',
+    ],
+    negatives: [
+      '바닥 먼지가 많아서 들어오자마자 보여요.',
+      '구석마다 지저분한 느낌이 남아 있어요.',
+      '냄새가 남아 있어서 오래 있으면 불편해요.',
+      '세면대 주변이 금방 지저분해져요.',
+      '환기를 해도 답답함이 잘 안 빠져요.',
+      '청소를 해도 금방 티가 나는 편이에요.',
+    ],
+    neutrals: [
+      '관리 상태가 아쉬워서 만족도가 낮아요.',
+      '개인 차원에서 감수해야 할 부분이 많아요.',
+    ],
+  },
+};
+
+function getRoomMood(roomNo: number): ReviewMood {
+  return ROOM_REVIEW_MOODS[roomNo] ?? 'mixed_positive';
+}
+
+function getMoodTexts(roomNo: number) {
+  return REVIEW_MOOD_TEXTS[getRoomMood(roomNo)];
+}
+
 function isDsmEmail(email: string): boolean {
   return email.trim().toLowerCase().endsWith('@dsm.hs.kr');
 }
@@ -258,6 +465,23 @@ function getRoomTheme(gender: Gender, roomNo: number) {
   if (gender === 'male' && roomNo === 505) return DIRTY_THEME;
   if (gender === 'female' && roomNo === 205) return DIRTY_THEME;
   return getThemesForGender(gender)[getThemeIndex(roomNo)];
+}
+
+export function getRoomIntro(gender: Gender, index: number) {
+  return (gender === 'male' ? MALE_ROOM_INTROS : FEMALE_ROOM_INTROS)[index % 12];
+}
+
+function getRoomRatingPattern(roomNo: number): number[] {
+  const mood = getRoomMood(roomNo);
+  if (mood === 'ultra_clean') return [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5];
+  if (mood === 'clean') return [5, 5, 4, 5, 4, 5, 4, 5, 4, 5, 3, 4];
+  if (mood === 'mixed_positive') return [4, 4, 5, 4, 3, 4, 5, 4, 4, 3, 5, 4];
+  if (mood === 'mixed_negative') return [3, 2, 4, 3, 2, 3, 4, 2, 3, 1, 3, 2];
+  return [1, 2, 2, 1, 3, 2, 1, 2, 1, 2, 3, 1];
+}
+
+export function getSeedReviewCount(index: number) {
+  return ROOM_REVIEW_SEED_BASE + index * 2;
 }
 
 function getThemeIndex(roomNo: number) {
@@ -289,7 +513,7 @@ function buildRoom(index: number, gender: Gender, roomNo: number): RoomDetail {
   };
 }
 
-function buildSeedRooms(): RoomDetail[] {
+export function buildSeedRooms(): RoomDetail[] {
   const maleRoomNos = ROOM_ROOM_NUMBERS.male;
   const femaleRoomNos = ROOM_ROOM_NUMBERS.female;
   return [
@@ -298,19 +522,25 @@ function buildSeedRooms(): RoomDetail[] {
   ];
 }
 
-function buildSeedReviews(roomId: string, count: number): StoredReview[] {
+export function buildSeedReviews(roomId: string, count: number, roomIntro: string): StoredReview[] {
   const roomNo = Number(roomId.split('-').pop() ?? '0');
-  const gender = roomId.includes('male') ? 'male' : 'female';
-  const theme = getRoomTheme(gender, roomNo);
+  const moodTexts = getMoodTexts(roomNo);
+  const ratingPattern = getRoomRatingPattern(roomNo);
+  const fallbackNeutral = moodTexts.neutrals[0] ?? '생활하기 괜찮아요.';
   const reviews: StoredReview[] = [];
   for (let index = 0; index < count; index += 1) {
-    const rating = theme.ratings[index % theme.ratings.length];
+    const rating = ratingPattern[index % ratingPattern.length];
     const createdAtOffset = index * 2 + (roomNo % 5);
     const helpfulBy = Array.from({ length: (index * 7 + roomNo) % 12 }, (_, helpfulIndex) => `seed-${roomId}-${index}-${helpfulIndex}`);
-    const positives = theme.positives[index % theme.positives.length];
-    const negatives = theme.negatives[index % theme.negatives.length];
-    const neutral = theme.neutral[index % theme.neutral.length];
-
+    const positives = moodTexts.positives[index % moodTexts.positives.length];
+    const negatives = moodTexts.negatives.length > 0 ? moodTexts.negatives[index % moodTexts.negatives.length] : '';
+    const neutral = moodTexts.neutrals.length > 0 ? moodTexts.neutrals[index % moodTexts.neutrals.length] : fallbackNeutral;
+    const opener = REVIEW_OPENERS[index % REVIEW_OPENERS.length];
+    const scene = REVIEW_SCENES[Math.floor(index / REVIEW_OPENERS.length) % REVIEW_SCENES.length];
+    const introSentence = `${roomIntro} ${opener} ${scene}`;
+    const positiveSentence = positives;
+    const negativeSentence = negatives;
+    const neutralSentence = neutral;
     reviews.push({
       id: `${roomId}-r${index + 1}`,
       roomId,
@@ -319,10 +549,10 @@ function buildSeedReviews(roomId: string, count: number): StoredReview[] {
       rating,
       content:
         rating >= 4
-          ? `${positives} ${neutral}`
+          ? `${introSentence}. ${positiveSentence}${neutralSentence ? ` ${neutralSentence}` : ''}`
           : rating <= 2
-            ? `${negatives} ${neutral}`
-            : `${neutral} ${positives}`,
+            ? `${introSentence}. ${negativeSentence}${neutralSentence ? ` ${neutralSentence}` : ''}`
+            : `${introSentence}. ${positiveSentence}${negativeSentence ? ` ${negativeSentence}` : ''}`,
       helpfulCount: helpfulBy.length,
       helpedByMe: false,
       createdAt: new Date(Date.UTC(2026, 4, 30) - createdAtOffset * 86_400_000).toISOString(),
@@ -353,6 +583,66 @@ function computePreviewKeywords(reviews: StoredReview[], fallbackTags: RoomTag[]
   if (ranked.length >= 2) return ranked.slice(0, 2);
   if (ranked.length === 1) return [ranked[0], fallbackTags[0]?.label ?? '리뷰'];
   return fallbackTags.slice(0, 2).map((tag) => tag.label);
+}
+
+function computeAiSentimentRates(reviews: StoredReview[]) {
+  const total = reviews.length;
+  if (total === 0) {
+    return { positive: 0, neutral: 0, negative: 0 };
+  }
+
+  const positiveHints = ['좋', '만족', '괜찮', '편하', '넓', '조용', '깔끔', '쾌적', '안정', '무난', '편리', '밝', '깨끗', '적응', '수월'];
+  const negativeHints = ['아쉽', '불편', '별로', '더럽', '지저분', '냄새', '벌레', '시끄', '좁', '답답', '힘들', '버겁', '대기', '고장', '문제'];
+
+  let positiveCount = 0;
+  let neutralCount = 0;
+  let negativeCount = 0;
+
+  for (const review of reviews) {
+    const content = review.content;
+    const positiveHits = positiveHints.filter((hint) => content.includes(hint)).length;
+    const negativeHits = negativeHints.filter((hint) => content.includes(hint)).length;
+
+    if (positiveHits > negativeHits) positiveCount += 1;
+    else if (negativeHits > positiveHits) negativeCount += 1;
+    else neutralCount += 1;
+  }
+
+  return {
+    positive: Math.round((positiveCount / total) * 100),
+    neutral: Math.round((neutralCount / total) * 100),
+    negative: Math.max(0, 100 - Math.round((positiveCount / total) * 100) - Math.round((neutralCount / total) * 100)),
+  };
+}
+
+function parseAiSentimentRates(rawText: string) {
+  const parsed = {
+    positiveRate: undefined as number | undefined,
+    neutralRate: undefined as number | undefined,
+    negativeRate: undefined as number | undefined,
+  };
+
+  for (const rawLine of rawText.split('\n')) {
+    const line = rawLine.trim();
+    if (!line) continue;
+    const [tag, ...rest] = line.split(':');
+    const value = rest.join(':').trim();
+    const parsedValue = Number(value);
+    if (Number.isNaN(parsedValue)) continue;
+    switch (tag.trim().toUpperCase()) {
+      case 'POSITIVE':
+        parsed.positiveRate = parsedValue;
+        break;
+      case 'NEUTRAL':
+        parsed.neutralRate = parsedValue;
+        break;
+      case 'NEGATIVE':
+        parsed.negativeRate = parsedValue;
+        break;
+    }
+  }
+
+  return parsed;
 }
 
 function sortReviews(list: StoredReview[], sort: ReviewSort): StoredReview[] {
@@ -411,7 +701,9 @@ async function initializeCollections() {
     users.createIndex({ email: 1 }, { unique: true }),
     verifications.createIndex({ email: 1 }, { unique: true }),
     verifications.createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
+    db.collection(AI_ANALYSIS_CACHE_COLLECTION).createIndex({ cacheKey: 1 }, { unique: true }),
   ]);
+  await db.collection(AI_ANALYSIS_CACHE_COLLECTION).deleteMany({});
 
   if (RESET_DB_ON_START) {
     await Promise.all([
@@ -437,8 +729,7 @@ async function initializeCollections() {
   const reviewCount = await reviews.countDocuments();
   if (allRooms.length > 0 && reviewCount === 0) {
     const seedReviews = allRooms.flatMap((room, index) => {
-      const roomSeedCount = 7 + ((room.roomNumber.charCodeAt(0) + index) % 4);
-      return buildSeedReviews(room.id, roomSeedCount);
+      return buildSeedReviews(room.id, getSeedReviewCount(index), getRoomIntro(room.gender, index));
     });
     await reviews.insertMany(seedReviews);
   }
@@ -451,7 +742,10 @@ let readyPromise: Promise<void> | null = null;
 
 async function ensureReady(): Promise<void> {
   if (!readyPromise) {
-    readyPromise = initializeCollections();
+    readyPromise = initializeCollections().catch((error) => {
+      readyPromise = null;
+      throw error;
+    });
   }
   return readyPromise;
 }
@@ -482,7 +776,7 @@ function getRefreshEmail(cookieHeader?: string | null): string | null {
   return verifyJwt(token, 'refresh')?.email ?? null;
 }
 
-async function recomputeRoomStats(roomId: string, db?: Db) {
+export async function recomputeRoomStats(roomId: string, db?: Db) {
   const database = db ?? (await getDb());
   const rooms = database.collection<RoomDetail>(ROOM_COLLECTION);
   const reviews = database.collection<StoredReview>(REVIEW_COLLECTION);
@@ -492,12 +786,13 @@ async function recomputeRoomStats(roomId: string, db?: Db) {
   const reviewDocs = await reviews.find({ roomId }).toArray();
   const total = reviewDocs.length;
   const ratingSum = reviewDocs.reduce((sum, review) => sum + review.rating, 0);
-  const positiveCount = reviewDocs.filter((review) => review.rating >= 4).length;
+  const averageRating = total ? ratingSum / total : 0;
+  const positiveRate = total ? Math.round(((averageRating - 1) / 4) * 100) : 0;
 
   const nextRoom: Partial<RoomDetail> = {
     reviewCount: total,
     rating: total ? Math.round((ratingSum / total) * 10) / 10 : 0,
-    positiveRate: total ? Math.round((positiveCount / total) * 100) : 0,
+    positiveRate,
     previewKeywords: total ? computePreviewKeywords(reviewDocs, room.tags) : room.tags.slice(0, 2).map((tag) => tag.label),
   };
 

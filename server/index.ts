@@ -1,7 +1,6 @@
 import 'dotenv/config';
 import express, { type Request, type Response } from 'express';
 import cors from 'cors';
-import Anthropic from '@anthropic-ai/sdk';
 import { streamRoomAnalysis, type SlimReview } from './anthropic.js';
 import { authCookieNames, buildAuthCookie } from './auth.js';
 import { store } from './store.js';
@@ -54,7 +53,7 @@ app.get('/api/health', (_req, res) => {
 
 // 헬스 체크
 app.get('/api/ai/health', (_req, res) => {
-  res.json({ ok: true, hasKey: !!process.env.ANTHROPIC_API_KEY });
+  res.json({ ok: true, hasKey: !!process.env.CHATGPT_API_KEY });
 });
 
 app.post('/api/auth/email-code', async (req: Request, res: Response) => {
@@ -225,13 +224,8 @@ app.post('/api/ai/rooms/:id/analyze/stream', async (req: Request, res: Response)
   if (!Array.isArray(reviews) || reviews.length === 0) {
     return res.status(400).json({ code: 'INVALID_INPUT', message: '리뷰 데이터가 비어 있습니다.' });
   }
-  if (!process.env.ANTHROPIC_API_KEY) {
-    return res
-      .status(500)
-      .json({ code: 'NO_API_KEY', message: '서버에 ANTHROPIC_API_KEY 가 설정되지 않았습니다.' });
-  }
 
-  // 클라이언트 연결 종료 시 Claude 호출도 취소
+  // 클라이언트 연결 종료 시 OpenAI 호출도 취소
   const controller = new AbortController();
   req.on('aborted', () => {
     // eslint-disable-next-line no-console
@@ -257,6 +251,7 @@ app.post('/api/ai/rooms/:id/analyze/stream', async (req: Request, res: Response)
 
   try {
     await streamRoomAnalysis(
+      req.params.id,
       reviews,
       (text) => {
         startSse();
@@ -288,26 +283,32 @@ app.post('/api/ai/rooms/:id/analyze/stream', async (req: Request, res: Response)
 });
 
 function normalizeError(err: unknown): { status: number; code: string; message: string } {
-  if (err instanceof Anthropic.RateLimitError) {
-    return { status: 429, code: 'RATE_LIMIT', message: 'AI 사용량이 많아 잠시 후 다시 시도해 주세요.' };
-  }
-  if (err instanceof Anthropic.AuthenticationError) {
-    return { status: 401, code: 'AUTH', message: 'AI 인증에 실패했습니다. API Key 를 확인해 주세요.' };
-  }
-  if (err instanceof Anthropic.APIError) {
-    return { status: err.status ?? 500, code: 'AI_ERROR', message: 'AI 분석 중 오류가 발생했습니다.' };
+  if (typeof err === 'object' && err !== null && 'status' in err) {
+    const status = typeof (err as { status?: unknown }).status === 'number' ? (err as { status: number }).status : 500;
+    if (status === 429) {
+      return { status, code: 'RATE_LIMIT', message: 'AI 사용량이 많아 잠시 후 다시 시도해 주세요.' };
+    }
+    if (status === 401) {
+      return { status, code: 'AUTH', message: 'AI 인증에 실패했습니다. API Key 를 확인해 주세요.' };
+    }
+    return { status, code: 'AI_ERROR', message: 'AI 분석 중 오류가 발생했습니다.' };
   }
   return { status: 500, code: 'UNKNOWN', message: 'AI 분석 중 알 수 없는 오류가 발생했습니다.' };
 }
 
 async function main() {
-  await store.init();
+  try {
+    await store.init();
+  } catch (error) {
+    // eslint-disable-next-line no-console
+    console.warn('[domo-ai] MongoDB 초기화 실패 — 서버는 시작하지만 DB 요청은 실패할 수 있습니다.', error);
+  }
   app.listen(PORT, () => {
     // eslint-disable-next-line no-console
     console.log(`[domo-ai] AI 프록시 서버 실행 → http://localhost:${PORT}`);
-    if (!process.env.ANTHROPIC_API_KEY) {
+    if (!process.env.CHATGPT_API_KEY) {
       // eslint-disable-next-line no-console
-      console.warn('[domo-ai] 경고: ANTHROPIC_API_KEY 가 설정되지 않았습니다. .env 를 확인하세요.');
+      console.warn('[domo-ai] 경고: CHATGPT_API_KEY 가 설정되지 않았습니다. .env 를 확인하세요.');
     }
   });
 }

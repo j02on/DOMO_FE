@@ -12,7 +12,10 @@ async function getClient(): Promise<MongoClient> {
 
   if (!clientPromise) {
     const client = new MongoClient(MONGODB_URI);
-    clientPromise = client.connect();
+    clientPromise = client.connect().catch((error) => {
+      clientPromise = null;
+      throw error;
+    });
   }
 
   return clientPromise;
